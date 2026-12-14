@@ -1,0 +1,14 @@
+{
+  "project": "Civic Sethu",
+  "dataset": "Demo 1 - Inheritance and RTC Mutation",
+  "embedding_model": "intfloat/multilingual-e5-large",
+  "embedding_dimensions": 1024,
+  "embedding_normalization": "L2 normalized",
+  "dense_vector_file": "demo1_dense_index.npz",
+  "dense_passage_file": "demo1_dense_passages.jsonl",
+  "bm25_index_file": "demo1_bm25_index.json",
+  "evidence_file": "demo1_evidence_dataset_v2.jsonl",
+  "rrf_constant": 60,
+  "created_utc": "2026-11-29T09:52:44.089793+00:00",
+  "generation_api": "Gemini integration pending"
+}

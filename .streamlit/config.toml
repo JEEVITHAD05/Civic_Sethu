@@ -1,0 +1,13 @@
+[theme]
+base = "light"
+primaryColor = "#7A1F2B"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F6F4"
+textColor = "#172B24"
+linkColor = "#0B5D48"
+borderColor = "#D5DFDA"
+codeBackgroundColor = "#F1F4F2"
+codeTextColor = "#172B24"
+font = "sans-serif"
+paddingTop = "1.5rem"
+paddingBottom = "2rem"

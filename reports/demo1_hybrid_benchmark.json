@@ -1,0 +1,1072 @@
+{
+  "resources": {
+    "rss_start_mb": 43.65,
+    "rss_after_index_mb": 52.66,
+    "rss_delta_mb": 9.02,
+    "bm25_load_ms": 27.75,
+    "bge_m3_18_passage_embed_ms": 3378.09,
+    "rss_end_mb": 53.51
+  },
+  "modes": {
+    "raw": [
+      {
+        "id": "RTC_EN",
+        "language": "English",
+        "query_used": "What information is recorded in a Record of Rights (RTC)?",
+        "norm_ms": 0.0,
+        "latencies_ms": {
+          "bm25": 0.319,
+          "dense_bge_m3": 1547.63,
+          "hybrid_rrf": 1549.23
+        },
+        "bm25": {
+          "top5_ids": [
+            "KLR_ACT_S130",
+            "KLR_ACT_S129",
+            "KLR_ACT_S132",
+            "KLR_ACT_S127",
+            "KLR_ACT_S133"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.25,
+          "ndcg_at_5": 0.4307,
+          "top1_gold_hit": false,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "dense_bge_m3": {
+          "top5_ids": [
+            "KLR_ACT_S127",
+            "SAKALA_ROR_CERT",
+            "KLR_ACT_S129",
+            "KLR_ACT_S128",
+            "KLR_ACT_S133"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "hybrid_rrf": {
+          "top5_ids": [
+            "KLR_ACT_S127",
+            "KLR_ACT_S129",
+            "KLR_ACT_S130",
+            "KLR_ACT_S132",
+            "KLR_ACT_S128"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        }
+      },
+      {
+        "id": "RTC_KN",
+        "language": "Kannada",
+        "query_used": "ಹಕ್ಕುಗಳ ದಾಖಲೆಯಲ್ಲಿ (RTC / ಪಹಣಿ) ಯಾವ ವಿವರಗಳನ್ನು ದಾಖಲಿಸಲಾಗುತ್ತದೆ?",
+        "norm_ms": 2297.08,
+        "latencies_ms": {
+          "bm25": 0.178,
+          "dense_bge_m3": 711.47,
+          "hybrid_rrf": 711.97
+        },
+        "bm25": {
+          "top5_ids": [],
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "top1_gold_hit": false,
+          "exact_subsection_in_top5": false,
+          "citation_evidence_correct": false,
+          "evidence_sufficient": false
+        },
+        "dense_bge_m3": {
+          "top5_ids": [
+            "KLR_ACT_S127",
+            "KLR_ACT_S129",
+            "SAKALA_ROR_CERT",
+            "KLR_ACT_S128",
+            "KLR_ACT_S133"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "hybrid_rrf": {
+          "top5_ids": [
+            "KLR_ACT_S127",
+            "KLR_ACT_S129",
+            "SAKALA_ROR_CERT",
+            "KLR_ACT_S128",
+            "KLR_ACT_S133"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        }
+      },
+      {
+        "id": "RTC_KG",
+        "language": "Kanglish",
+        "query_used": "RTC athava pahaniyalli yava vivaragalu record aaguttave?",
+        "norm_ms": 2315.66,
+        "latencies_ms": {
+          "bm25": 0.175,
+          "dense_bge_m3": 733.15,
+          "hybrid_rrf": 733.58
+        },
+        "bm25": {
+          "top5_ids": [],
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "top1_gold_hit": false,
+          "exact_subsection_in_top5": false,
+          "citation_evidence_correct": false,
+          "evidence_sufficient": false
+        },
+        "dense_bge_m3": {
+          "top5_ids": [
+            "KLR_ACT_S133",
+            "KLR_ACT_S129",
+            "SAKALA_ROR_CERT",
+            "KLR_ACT_S128",
+            "KLR_ACT_S130"
+          ],
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "top1_gold_hit": false,
+          "exact_subsection_in_top5": false,
+          "citation_evidence_correct": false,
+          "evidence_sufficient": true
+        },
+        "hybrid_rrf": {
+          "top5_ids": [
+            "KLR_ACT_S133",
+            "KLR_ACT_S129",
+            "SAKALA_ROR_CERT",
+            "KLR_ACT_S128",
+            "KLR_ACT_S130"
+          ],
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "top1_gold_hit": false,
+          "exact_subsection_in_top5": false,
+          "citation_evidence_correct": false,
+          "evidence_sufficient": true
+        }
+      },
+      {
+        "id": "INH_EN",
+        "language": "English",
+        "query_used": "My father passed away. How is inheritance of his agricultural land reported and reflected in the RTC?",
+        "norm_ms": 0.0,
+        "latencies_ms": {
+          "bm25": 0.177,
+          "dense_bge_m3": 1530.2,
+          "hybrid_rrf": 1530.83
+        },
+        "bm25": {
+          "top5_ids": [
+            "KLR_ACT_S128",
+            "KLR_ACT_S136",
+            "KLR_ACT_S135",
+            "KLR_ACT_S130",
+            "KLR_ACT_S129"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8503,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "dense_bge_m3": {
+          "top5_ids": [
+            "KLR_ACT_S129",
+            "KLR_ACT_S128",
+            "KLR_ACT_S127",
+            "KLR_ACT_S133",
+            "KLR_ACT_S132"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "hybrid_rrf": {
+          "top5_ids": [
+            "KLR_ACT_S128",
+            "KLR_ACT_S129",
+            "KLR_ACT_S130",
+            "KLR_ACT_S133",
+            "KLR_ACT_S132"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        }
+      },
+      {
+        "id": "INH_KN",
+        "language": "Kannada",
+        "query_used": "ನನ್ನ ತಂದೆ ನಿಧನರಾಗಿದ್ದಾರೆ. ಅವರ ಕೃಷಿ ಭೂಮಿಯ ವಾರಸುದಾರಿಕೆ ಹಕ್ಕನ್ನು ಹೇಗೆ ವರದಿ ಮಾಡಬೇಕು ಮತ್ತು RTC ಯಲ್ಲಿ ಹೇಗೆ ನಮೂದಿಸಲಾಗುತ್ತದೆ?",
+        "norm_ms": 3871.6,
+        "latencies_ms": {
+          "bm25": 0.213,
+          "dense_bge_m3": 708.28,
+          "hybrid_rrf": 708.59
+        },
+        "bm25": {
+          "top5_ids": [],
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "top1_gold_hit": false,
+          "exact_subsection_in_top5": false,
+          "citation_evidence_correct": false,
+          "evidence_sufficient": false
+        },
+        "dense_bge_m3": {
+          "top5_ids": [
+            "KLR_ACT_S129",
+            "KLR_ACT_S128",
+            "KLR_ACT_S127",
+            "KLR_ACT_S132",
+            "KLR_ACT_S133"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "hybrid_rrf": {
+          "top5_ids": [
+            "KLR_ACT_S129",
+            "KLR_ACT_S128",
+            "KLR_ACT_S127",
+            "KLR_ACT_S132",
+            "KLR_ACT_S133"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        }
+      },
+      {
+        "id": "INH_KG",
+        "language": "Kanglish",
+        "query_used": "Nanna tande teerikondiddare. Avara krishi bhoomiya varasudarike hakku report maadi RTC yalli hege mutation aaguttade?",
+        "norm_ms": 8897.76,
+        "latencies_ms": {
+          "bm25": 0.14,
+          "dense_bge_m3": 744.5,
+          "hybrid_rrf": 745.01
+        },
+        "bm25": {
+          "top5_ids": [
+            "KLR_ACT_S128",
+            "SAKALA_MUTATION_EXTRACT",
+            "KLR_ACT_S129"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9197,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "dense_bge_m3": {
+          "top5_ids": [
+            "KLR_ACT_S129",
+            "KLR_ACT_S133",
+            "KLR_ACT_S134",
+            "KLR_ACT_S132",
+            "SAKALA_MUTATION_EXTRACT"
+          ],
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.6131,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": false,
+          "citation_evidence_correct": false,
+          "evidence_sufficient": false
+        },
+        "hybrid_rrf": {
+          "top5_ids": [
+            "KLR_ACT_S129",
+            "KLR_ACT_S128",
+            "SAKALA_MUTATION_EXTRACT",
+            "KLR_ACT_S133",
+            "KLR_ACT_S134"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        }
+      },
+      {
+        "id": "OBJ_EN",
+        "language": "English",
+        "query_used": "What happens when someone objects to a mutation entry or wants to appeal a mutation order?",
+        "norm_ms": 0.0,
+        "latencies_ms": {
+          "bm25": 0.25,
+          "dense_bge_m3": 715.68,
+          "hybrid_rrf": 716.13
+        },
+        "bm25": {
+          "top5_ids": [
+            "KLR_ACT_S136",
+            "KLR_ACT_S132",
+            "KLR_ACT_S129",
+            "SAKALA_MUTATION_EXTRACT",
+            "KLR_ACT_S135"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9197,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "dense_bge_m3": {
+          "top5_ids": [
+            "KLR_ACT_S129",
+            "KLR_ACT_S132",
+            "KLR_ACT_S136",
+            "KLR_ACT_S133",
+            "SAKALA_MUTATION_EXTRACT"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9197,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "hybrid_rrf": {
+          "top5_ids": [
+            "KLR_ACT_S129",
+            "KLR_ACT_S136",
+            "KLR_ACT_S132",
+            "SAKALA_MUTATION_EXTRACT",
+            "KLR_ACT_S133"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        }
+      },
+      {
+        "id": "OBJ_KN",
+        "language": "Kannada",
+        "query_used": "ಭೂಮಿ ಮ್ಯೂಟೇಶನ್ ದಾಖಲೆಗೆ ಯಾರಾದರೂ ಆಕ್ಷೇಪಣೆ ಸಲ್ಲಿಸಿದರೆ ಏನಾಗುತ್ತದೆ ಮತ್ತು ಮ್ಯೂಟೇಶನ್ ಆದೇಶದ ವಿರುದ್ಧ ಮೇಲ್ಮನವಿ ಹೇಗೆ ಸಲ್ಲಿಸುವುದು?",
+        "norm_ms": 5231.04,
+        "latencies_ms": {
+          "bm25": 0.209,
+          "dense_bge_m3": 728.83,
+          "hybrid_rrf": 729.13
+        },
+        "bm25": {
+          "top5_ids": [],
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "top1_gold_hit": false,
+          "exact_subsection_in_top5": false,
+          "citation_evidence_correct": false,
+          "evidence_sufficient": false
+        },
+        "dense_bge_m3": {
+          "top5_ids": [
+            "KLR_ACT_S129",
+            "KLR_ACT_S132",
+            "KLR_ACT_S135",
+            "KLR_ACT_S128",
+            "KLR_ACT_S130"
+          ],
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.6131,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": false,
+          "citation_evidence_correct": false,
+          "evidence_sufficient": true
+        },
+        "hybrid_rrf": {
+          "top5_ids": [
+            "KLR_ACT_S129",
+            "KLR_ACT_S132",
+            "KLR_ACT_S135",
+            "KLR_ACT_S128",
+            "KLR_ACT_S130"
+          ],
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.6131,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": false,
+          "citation_evidence_correct": false,
+          "evidence_sufficient": true
+        }
+      },
+      {
+        "id": "OBJ_KG",
+        "language": "Kanglish",
+        "query_used": "Mutation entry ge yaaradaru objection hakidre enu aaguttade mattu mutation order mele appeal hege maaduvudu?",
+        "norm_ms": 2700.74,
+        "latencies_ms": {
+          "bm25": 0.208,
+          "dense_bge_m3": 746.35,
+          "hybrid_rrf": 746.74
+        },
+        "bm25": {
+          "top5_ids": [
+            "KLR_ACT_S136",
+            "SAKALA_MUTATION_EXTRACT",
+            "KLR_ACT_S129",
+            "KLR_ACT_S132",
+            "KLR_ACT_S133"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9197,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "dense_bge_m3": {
+          "top5_ids": [
+            "KLR_ACT_S129",
+            "KLR_ACT_S133",
+            "SAKALA_MUTATION_EXTRACT",
+            "KLR_ACT_S132",
+            "KLR_ACT_S134"
+          ],
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.6131,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": false,
+          "citation_evidence_correct": false,
+          "evidence_sufficient": true
+        },
+        "hybrid_rrf": {
+          "top5_ids": [
+            "KLR_ACT_S129",
+            "SAKALA_MUTATION_EXTRACT",
+            "KLR_ACT_S136",
+            "KLR_ACT_S133",
+            "KLR_ACT_S132"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9197,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        }
+      }
+    ],
+    "normalized": [
+      {
+        "id": "RTC_EN",
+        "language": "English",
+        "query_used": "What information is recorded in a Record of Rights (RTC)?",
+        "norm_ms": 0.0,
+        "latencies_ms": {
+          "bm25": 0.143,
+          "dense_bge_m3": 770.15,
+          "hybrid_rrf": 770.97
+        },
+        "bm25": {
+          "top5_ids": [
+            "KLR_ACT_S130",
+            "KLR_ACT_S129",
+            "KLR_ACT_S132",
+            "KLR_ACT_S127",
+            "KLR_ACT_S133"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.25,
+          "ndcg_at_5": 0.4307,
+          "top1_gold_hit": false,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "dense_bge_m3": {
+          "top5_ids": [
+            "KLR_ACT_S127",
+            "SAKALA_ROR_CERT",
+            "KLR_ACT_S129",
+            "KLR_ACT_S128",
+            "KLR_ACT_S133"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "hybrid_rrf": {
+          "top5_ids": [
+            "KLR_ACT_S127",
+            "KLR_ACT_S129",
+            "KLR_ACT_S130",
+            "KLR_ACT_S132",
+            "KLR_ACT_S128"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        }
+      },
+      {
+        "id": "RTC_KN",
+        "language": "Kannada",
+        "query_used": "What details are recorded in the Record of Rights (RTC)?",
+        "norm_ms": 2297.08,
+        "latencies_ms": {
+          "bm25": 0.233,
+          "dense_bge_m3": 709.17,
+          "hybrid_rrf": 709.69
+        },
+        "bm25": {
+          "top5_ids": [
+            "KLR_ACT_S127",
+            "KLR_ACT_S129",
+            "KLR_ACT_S130",
+            "KLR_ACT_S132",
+            "KLR_ACT_S133"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "dense_bge_m3": {
+          "top5_ids": [
+            "KLR_ACT_S127",
+            "SAKALA_ROR_CERT",
+            "KLR_ACT_S129",
+            "KLR_ACT_S128",
+            "KLR_ACT_S133"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "hybrid_rrf": {
+          "top5_ids": [
+            "KLR_ACT_S127",
+            "KLR_ACT_S129",
+            "KLR_ACT_S133",
+            "KLR_ACT_S130",
+            "KLR_ACT_S128"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        }
+      },
+      {
+        "id": "RTC_KG",
+        "language": "Kanglish",
+        "query_used": "What details are recorded in the Record of Rights (RTC) or Pahani?",
+        "norm_ms": 2315.66,
+        "latencies_ms": {
+          "bm25": 0.215,
+          "dense_bge_m3": 753.59,
+          "hybrid_rrf": 754.21
+        },
+        "bm25": {
+          "top5_ids": [
+            "KLR_ACT_S127",
+            "KLR_ACT_S130",
+            "KLR_ACT_S129",
+            "KLR_ACT_S132",
+            "KLR_ACT_S133"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "dense_bge_m3": {
+          "top5_ids": [
+            "KLR_ACT_S129",
+            "SAKALA_ROR_CERT",
+            "KLR_ACT_S127",
+            "KLR_ACT_S133",
+            "KLR_ACT_S128"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.3333,
+          "ndcg_at_5": 0.5,
+          "top1_gold_hit": false,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "hybrid_rrf": {
+          "top5_ids": [
+            "KLR_ACT_S127",
+            "KLR_ACT_S129",
+            "KLR_ACT_S130",
+            "KLR_ACT_S133",
+            "KLR_ACT_S132"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        }
+      },
+      {
+        "id": "INH_EN",
+        "language": "English",
+        "query_used": "My father passed away. How is inheritance of his agricultural land reported and reflected in the RTC?",
+        "norm_ms": 0.0,
+        "latencies_ms": {
+          "bm25": 0.374,
+          "dense_bge_m3": 728.97,
+          "hybrid_rrf": 729.55
+        },
+        "bm25": {
+          "top5_ids": [
+            "KLR_ACT_S128",
+            "KLR_ACT_S136",
+            "KLR_ACT_S135",
+            "KLR_ACT_S130",
+            "KLR_ACT_S129"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8503,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "dense_bge_m3": {
+          "top5_ids": [
+            "KLR_ACT_S129",
+            "KLR_ACT_S128",
+            "KLR_ACT_S127",
+            "KLR_ACT_S133",
+            "KLR_ACT_S132"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "hybrid_rrf": {
+          "top5_ids": [
+            "KLR_ACT_S128",
+            "KLR_ACT_S129",
+            "KLR_ACT_S130",
+            "KLR_ACT_S133",
+            "KLR_ACT_S132"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        }
+      },
+      {
+        "id": "INH_KN",
+        "language": "Kannada",
+        "query_used": "How to report inheritance rights of father's agricultural land and how it is recorded in RTC?",
+        "norm_ms": 3871.6,
+        "latencies_ms": {
+          "bm25": 0.177,
+          "dense_bge_m3": 1110.13,
+          "hybrid_rrf": 1110.51
+        },
+        "bm25": {
+          "top5_ids": [
+            "KLR_ACT_S128",
+            "KLR_ACT_S129",
+            "KLR_ACT_S132",
+            "KLR_ACT_S130",
+            "KLR_ACT_S127"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "dense_bge_m3": {
+          "top5_ids": [
+            "KLR_ACT_S129",
+            "KLR_ACT_S128",
+            "KLR_ACT_S127",
+            "KLR_ACT_S133",
+            "KLR_ACT_S132"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "hybrid_rrf": {
+          "top5_ids": [
+            "KLR_ACT_S128",
+            "KLR_ACT_S129",
+            "KLR_ACT_S127",
+            "KLR_ACT_S132",
+            "KLR_ACT_S133"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        }
+      },
+      {
+        "id": "INH_KG",
+        "language": "Kanglish",
+        "query_used": "How to report father's death and mutation of agricultural land inheritance rights in RTC?",
+        "norm_ms": 8897.76,
+        "latencies_ms": {
+          "bm25": 0.373,
+          "dense_bge_m3": 722.25,
+          "hybrid_rrf": 722.92
+        },
+        "bm25": {
+          "top5_ids": [
+            "KLR_ACT_S128",
+            "KLR_ACT_S129",
+            "KLR_ACT_S127",
+            "KLR_ACT_S132",
+            "KLR_ACT_S134"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "dense_bge_m3": {
+          "top5_ids": [
+            "KLR_ACT_S129",
+            "KLR_ACT_S128",
+            "KLR_ACT_S133",
+            "KLR_ACT_S132",
+            "KLR_ACT_S134"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "hybrid_rrf": {
+          "top5_ids": [
+            "KLR_ACT_S128",
+            "KLR_ACT_S129",
+            "KLR_ACT_S132",
+            "KLR_ACT_S127",
+            "KLR_ACT_S133"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        }
+      },
+      {
+        "id": "OBJ_EN",
+        "language": "English",
+        "query_used": "What happens when someone objects to a mutation entry or wants to appeal a mutation order?",
+        "norm_ms": 0.0,
+        "latencies_ms": {
+          "bm25": 0.159,
+          "dense_bge_m3": 1119.6,
+          "hybrid_rrf": 1120.09
+        },
+        "bm25": {
+          "top5_ids": [
+            "KLR_ACT_S136",
+            "KLR_ACT_S132",
+            "KLR_ACT_S129",
+            "SAKALA_MUTATION_EXTRACT",
+            "KLR_ACT_S135"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9197,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "dense_bge_m3": {
+          "top5_ids": [
+            "KLR_ACT_S129",
+            "KLR_ACT_S132",
+            "KLR_ACT_S136",
+            "KLR_ACT_S133",
+            "SAKALA_MUTATION_EXTRACT"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9197,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "hybrid_rrf": {
+          "top5_ids": [
+            "KLR_ACT_S129",
+            "KLR_ACT_S136",
+            "KLR_ACT_S132",
+            "SAKALA_MUTATION_EXTRACT",
+            "KLR_ACT_S133"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        }
+      },
+      {
+        "id": "OBJ_KN",
+        "language": "Kannada",
+        "query_used": "What happens if someone files an objection to land mutation records and how to file an appeal against mutation order?",
+        "norm_ms": 5231.04,
+        "latencies_ms": {
+          "bm25": 9.335,
+          "dense_bge_m3": 1103.26,
+          "hybrid_rrf": 1112.73
+        },
+        "bm25": {
+          "top5_ids": [
+            "KLR_ACT_S136",
+            "KLR_ACT_S129",
+            "KLR_ACT_S132",
+            "KLR_ACT_S135",
+            "SAKALA_MUTATION_EXTRACT"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "dense_bge_m3": {
+          "top5_ids": [
+            "KLR_ACT_S129",
+            "KLR_ACT_S132",
+            "KLR_ACT_S134",
+            "KLR_ACT_S136",
+            "KLR_ACT_S135"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8772,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "hybrid_rrf": {
+          "top5_ids": [
+            "KLR_ACT_S129",
+            "KLR_ACT_S136",
+            "KLR_ACT_S132",
+            "KLR_ACT_S135",
+            "KLR_ACT_S133"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        }
+      },
+      {
+        "id": "OBJ_KG",
+        "language": "Kanglish",
+        "query_used": "What happens if someone files an objection to a mutation entry and how to file an appeal against a mutation order?",
+        "norm_ms": 2700.74,
+        "latencies_ms": {
+          "bm25": 0.296,
+          "dense_bge_m3": 724.42,
+          "hybrid_rrf": 724.84
+        },
+        "bm25": {
+          "top5_ids": [
+            "KLR_ACT_S136",
+            "KLR_ACT_S135",
+            "KLR_ACT_S129",
+            "KLR_ACT_S132",
+            "SAKALA_MUTATION_EXTRACT"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9197,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "dense_bge_m3": {
+          "top5_ids": [
+            "KLR_ACT_S129",
+            "KLR_ACT_S132",
+            "KLR_ACT_S136",
+            "KLR_ACT_S135",
+            "SAKALA_MUTATION_EXTRACT"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9197,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        },
+        "hybrid_rrf": {
+          "top5_ids": [
+            "KLR_ACT_S129",
+            "KLR_ACT_S136",
+            "KLR_ACT_S132",
+            "KLR_ACT_S135",
+            "SAKALA_MUTATION_EXTRACT"
+          ],
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "top1_gold_hit": true,
+          "exact_subsection_in_top5": true,
+          "citation_evidence_correct": true,
+          "evidence_sufficient": true
+        }
+      }
+    ]
+  },
+  "abstention": {
+    "ABS_RTC_LOOKUP_EN": {
+      "normalized_query": "How can I check the RTC of my agricultural land?",
+      "bm25_abstained": true,
+      "dense_abstained": true,
+      "hybrid_rrf_abstained": true
+    },
+    "ABS_OOS_EN": {
+      "normalized_query": "How do I renew my driving licence in Karnataka?",
+      "bm25_abstained": true,
+      "dense_abstained": true,
+      "hybrid_rrf_abstained": true
+    },
+    "ABS_OOS_KN": {
+      "normalized_query": "How to renew driving license in Karnataka?",
+      "bm25_abstained": true,
+      "dense_abstained": true,
+      "hybrid_rrf_abstained": true
+    }
+  }
+}

@@ -1,0 +1,3587 @@
+{
+  "availability": {
+    "@cf/zai-org/glm-4.7-flash": {
+      "ok": true,
+      "status_code": 200,
+      "elapsed_s": 0.905,
+      "has_content": true,
+      "has_reasoning_content": false,
+      "finish_reason": "stop",
+      "extra_body": {
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "error": null
+    },
+    "@cf/meta/llama-3.3-70b-instruct-fp8-fast": {
+      "ok": true,
+      "status_code": 200,
+      "elapsed_s": 4.104,
+      "has_content": true,
+      "has_reasoning_content": false,
+      "finish_reason": "stop",
+      "extra_body": {},
+      "error": null
+    },
+    "@cf/meta/llama-4-scout-17b-16e-instruct": {
+      "ok": true,
+      "status_code": 200,
+      "elapsed_s": 0.521,
+      "has_content": true,
+      "has_reasoning_content": false,
+      "finish_reason": "stop",
+      "extra_body": {},
+      "error": null
+    },
+    "@cf/mistralai/mistral-small-3.1-24b-instruct": {
+      "ok": true,
+      "status_code": 200,
+      "elapsed_s": 1.002,
+      "has_content": true,
+      "has_reasoning_content": false,
+      "finish_reason": "stop",
+      "extra_body": {},
+      "error": null
+    },
+    "@cf/qwen/qwen3.8-27b": {
+      "ok": true,
+      "status_code": 200,
+      "elapsed_s": 0.846,
+      "has_content": true,
+      "has_reasoning_content": false,
+      "finish_reason": "stop",
+      "extra_body": {
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "error": null
+    },
+    "@cf/google/gemma-4-26b-a4b-it": {
+      "ok": true,
+      "status_code": 200,
+      "elapsed_s": 1.451,
+      "has_content": true,
+      "has_reasoning_content": false,
+      "finish_reason": "stop",
+      "extra_body": {
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "error": null
+    },
+    "@cf/zai-org/glm-5.3": {
+      "ok": false,
+      "status_code": 403,
+      "elapsed_s": 0.516,
+      "has_content": false,
+      "has_reasoning_content": false,
+      "finish_reason": null,
+      "extra_body": {},
+      "error": "{'errors': [{'message': 'AiError: Model @cf/zai-org/glm-5.3 is not available on the Workers Free plan: Model @cf/zai-org/glm-5.3 is not available on the Workers Free plan. Upgrade to access this model: https://dash.cloudflare.com/?to=/:account/workers/plans (596625f1-88bd-4477-a754-d50521ea7fe4)', '"
+    },
+    "@cf/openai/gpt-oss-20b": {
+      "ok": true,
+      "status_code": 200,
+      "elapsed_s": 1.23,
+      "has_content": true,
+      "has_reasoning_content": true,
+      "finish_reason": "stop",
+      "extra_body": {},
+      "error": null
+    }
+  },
+  "models": {
+    "@cf/zai-org/glm-4.7-flash": [
+      {
+        "id": "RTC_EN",
+        "topic": "RTC information",
+        "language": "English",
+        "question": "What information is recorded in a Record of Rights (RTC)?",
+        "expected_sections": [
+          "127"
+        ],
+        "normalization": {
+          "skipped": true,
+          "elapsed_s": 0.0
+        },
+        "retrieval_query": "What information is recorded in a Record of Rights (RTC)?",
+        "retrieved_ids": [
+          "KLR_ACT_S130",
+          "KLR_ACT_S129",
+          "KLR_ACT_S132",
+          "KLR_ACT_S127",
+          "KLR_ACT_S133"
+        ],
+        "retrieved_sections": [
+          "130",
+          "129",
+          "132",
+          "127",
+          "133"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 2.713,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "130",
+            "129",
+            "132",
+            "127",
+            "133"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "The Record of Rights (RTC) includes the names of persons who are holders, occupants, owners, mortgagees, landlords or tenants of the land or assignees of the rent or revenue thereof; the nature and extent of the respective interest of such persons and the conditions or liabilities (if any) attaching thereto; the rent or revenue (if any) payable by or to any of such persons; and such other particulars as may be prescribed.",
+            "simple_explanation": "The law states that the Record of Rights must contain the names of people holding or owning the land, the type and extent of their rights and any conditions attached, the rent or revenue involved, and any other details that the government decides to include.",
+            "limitations": [
+              "The text does not specify the exact 'other particulars' that may be prescribed.",
+              "The text does not list the specific nature of the interest (e.g., leasehold, freehold) or the conditions of liability.",
+              "The text does not specify the rent or revenue amounts."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "RTC_KN",
+        "topic": "RTC information",
+        "language": "Kannada",
+        "question": "ಹಕ್ಕುಗಳ ದಾಖಲೆಯಲ್ಲಿ (RTC / ಪಹಣಿ) ಯಾವ ವಿವರಗಳನ್ನು ದಾಖಲಿಸಲಾಗುತ್ತದೆ?",
+        "expected_sections": [
+          "127"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 16.356,
+          "output": "What details are recorded in the Record of Rights (RTC / Pahani)?",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "What details are recorded in the Record of Rights (RTC / Pahani)?",
+        "retrieved_ids": [
+          "KLR_ACT_S127",
+          "KLR_ACT_S129",
+          "KLR_ACT_S130",
+          "KLR_ACT_S132",
+          "KLR_ACT_S133"
+        ],
+        "retrieved_sections": [
+          "127",
+          "129",
+          "130",
+          "132",
+          "133"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 13.218,
+          "finish_reason": "length",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "127",
+            "129",
+            "130",
+            "132",
+            "133"
+          ],
+          "json_valid": false,
+          "parse_error": "JSONDecodeError",
+          "raw_preview": "```json\n{\n  \"direct_answer\": \"ಹಕ್ಕುಗಳ ದಾಖಲೆಯಲ್ಲಿ (RTC) ಈ ವಿವರಗಳನ್ನು ದಾಖಲಿಸಲಾಗುತ್ತದೆ: ಭೂಮಿಯ ಹಿಡುವಳಿದಾರರು, ಆಸ್ತಿದಾರರು, ಮಾರ್ಗಣಿಗಳು, ಭೂಮಾಲೀಕರು, ಬಾಡಿಗೆದಾರರು ಅಥವಾ ಬಾಡಿಗೆ ಅಥವಾ ಆದಾಯದ ಹಕ್ಕುಗಳನ್ನು ಪಡೆದವರ ಹೆಸರುಗಳು; ಅವರ ಪ್ರತಿಯೊಬ್ಬರ ಹಕ್ಕಿನ ಸ್ವಭಾವ ಮತ್ತು ವ್ಯಾಪ್ತಿ, ಅದಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ಷರತ್ತುಗಳು ಅಥವಾ ಹೊಣೆಗಾರಿಕೆಗಳು (ಇದ್"
+        }
+      },
+      {
+        "id": "RTC_KG",
+        "topic": "RTC information",
+        "language": "Kanglish",
+        "question": "RTC athava pahaniyalli yava vivaragalu record aaguttave?",
+        "expected_sections": [
+          "127"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 1.686,
+          "output": "Query: In the Karnataka land revenue Record of Rights (RTC) or Pahani, what specific details are recorded?",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "Query: In the Karnataka land revenue Record of Rights (RTC) or Pahani, what specific details are recorded?",
+        "retrieved_ids": [
+          "KLR_ACT_S127",
+          "KLR_ACT_S135",
+          "KLR_ACT_S129",
+          "KLR_ACT_S132",
+          "KLR_ACT_S130"
+        ],
+        "retrieved_sections": [
+          "127",
+          "135",
+          "129",
+          "132",
+          "130"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 3.945,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "127",
+            "135",
+            "129",
+            "132",
+            "130"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "The Record of Rights (RTC) includes the names of persons who are holders, occupants, owners, mortgagees, landlords or tenants of the land or assignees of the rent or revenue thereof; the nature and extent of the respective interest of such persons and the conditions or liabilities (if any) attaching thereto; the rent or revenue (if any) payable by or to any of such persons; and such other particulars as may be prescribed.",
+            "simple_explanation": "The law says the RTC must list who owns or rents the land, what kind of rights they have, any conditions or debts attached to that land, and any rent or revenue involved. It can also include other details that the government decides to add.",
+            "limitations": [
+              "The text does not list specific details like survey numbers, plot sizes, or crop types.",
+              "The text does not mention the Pahani document by name.",
+              "The text does not provide information on how to obtain a copy of the RTC."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "INH_EN",
+        "topic": "Inheritance and mutation",
+        "language": "English",
+        "question": "My father passed away. How is inheritance of his agricultural land reported and reflected in the RTC?",
+        "expected_sections": [
+          "128",
+          "129"
+        ],
+        "normalization": {
+          "skipped": true,
+          "elapsed_s": 0.0
+        },
+        "retrieval_query": "My father passed away. How is inheritance of his agricultural land reported and reflected in the RTC?",
+        "retrieved_ids": [
+          "KLR_ACT_S128",
+          "KLR_ACT_S136",
+          "KLR_ACT_S135",
+          "KLR_ACT_S130",
+          "KLR_ACT_S129"
+        ],
+        "retrieved_sections": [
+          "128",
+          "136",
+          "135",
+          "130",
+          "129"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 3.421,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "128",
+            "136",
+            "135",
+            "130",
+            "129"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "The inheritance of agricultural land is reported to the prescribed officer of the village orally or in writing within three months of the acquisition. The officer then enters the report in the Register of Mutations. Once the entry is certified, it is transferred to the Record of Rights.",
+            "simple_explanation": "If you inherit land, you must tell the village officer within three months. The officer writes this down in the Register of Mutations. After checking and certifying the entry, it is moved to the Record of Rights.",
+            "limitations": [
+              "The text does not specify the exact name of the 'prescribed officer' or the 'prescribed manner' for the transfer.",
+              "The text does not provide information on the specific fees or penalties for reporting.",
+              "The text does not mention the specific form or documents required to be submitted with the report.",
+              "The text does not provide details on the process for minors or disqualified persons."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "INH_KN",
+        "topic": "Inheritance and mutation",
+        "language": "Kannada",
+        "question": "ನನ್ನ ತಂದೆ ನಿಧನರಾಗಿದ್ದಾರೆ. ಅವರ ಕೃಷಿ ಭೂಮಿಯ ವಾರಸುದಾರಿಕೆ ಹಕ್ಕನ್ನು ಹೇಗೆ ವರದಿ ಮಾಡಬೇಕು ಮತ್ತು RTC ಯಲ್ಲಿ ಹೇಗೆ ನಮೂದಿಸಲಾಗುತ್ತದೆ?",
+        "expected_sections": [
+          "128",
+          "129"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 0.875,
+          "output": "How to report and enter agricultural land inheritance rights in the Record of Rights (RTC) after my father's death?",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "How to report and enter agricultural land inheritance rights in the Record of Rights (RTC) after my father's death?",
+        "retrieved_ids": [
+          "KLR_ACT_S129",
+          "KLR_ACT_S128",
+          "KLR_ACT_S127",
+          "KLR_ACT_S132",
+          "KLR_ACT_S130"
+        ],
+        "retrieved_sections": [
+          "129",
+          "128",
+          "127",
+          "132",
+          "130"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": false,
+          "elapsed_s": 35.017,
+          "finish_reason": null,
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "129",
+            "128",
+            "127",
+            "132",
+            "130"
+          ],
+          "json_valid": false,
+          "error": "Request timed out"
+        }
+      },
+      {
+        "id": "INH_KG",
+        "topic": "Inheritance and mutation",
+        "language": "Kanglish",
+        "question": "Nanna tande teerikondiddare. Avara krishi bhoomiya varasudarike hakku report maadi RTC yalli hege mutation aaguttade?",
+        "expected_sections": [
+          "128",
+          "129"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 3.64,
+          "output": "Query: How to obtain a report of rights in the Record of Rights (RTC) for agricultural land in Karnataka, specifically regarding the inheritance rights of a sister?",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "Query: How to obtain a report of rights in the Record of Rights (RTC) for agricultural land in Karnataka, specifically regarding the inheritance rights of a sister?",
+        "retrieved_ids": [
+          "KLR_ACT_S128",
+          "KLR_ACT_S129",
+          "KLR_ACT_S133",
+          "KLR_ACT_S127",
+          "KLR_ACT_S132"
+        ],
+        "retrieved_sections": [
+          "128",
+          "129",
+          "133",
+          "127",
+          "132"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": false,
+        "answer": {
+          "attempted": false
+        }
+      },
+      {
+        "id": "OBJ_EN",
+        "topic": "Mutation objections",
+        "language": "English",
+        "question": "What happens when someone objects to a mutation entry or wants to appeal a mutation order?",
+        "expected_sections": [
+          "129",
+          "136"
+        ],
+        "normalization": {
+          "skipped": true,
+          "elapsed_s": 0.0
+        },
+        "retrieval_query": "What happens when someone objects to a mutation entry or wants to appeal a mutation order?",
+        "retrieved_ids": [
+          "KLR_ACT_S136",
+          "KLR_ACT_S132",
+          "KLR_ACT_S129",
+          "SAKALA_MUTATION_EXTRACT",
+          "KLR_ACT_S135"
+        ],
+        "retrieved_sections": [
+          "136",
+          "132",
+          "129",
+          "SAKALA_MUTATION_EXTRACT",
+          "135"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 8.579,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "136",
+            "132",
+            "129",
+            "135"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "If a person objects to a mutation entry, the prescribed officer must enter the particulars of the objection in a Register of Disputed Cases. The officer holding the enquiry has powers under Chapter III to dispose of the objection. If a person is affected by an order under section 129(4) or an entry certified under section 129(6), they may appeal to a prescribed officer within 60 days of the communication of the order or knowledge of the entry, and the decision is final.",
+            "simple_explanation": "When someone objects to a mutation, the officer records the objection in a Disputed Cases register and investigates it. If someone is unhappy with a specific order or certified entry, they can appeal to a specific officer within 60 days, and that officer's decision is the last step.",
+            "limitations": [
+              "The text does not specify the exact identity of the 'prescribed officer' or the 'State Government' for the appeal.",
+              "The text does not provide details on the procedure for filing the appeal or the specific grounds for appeal.",
+              "The text does not mention the time limit for filing an objection, only the appeal period.",
+              "The text does not specify the procedure for the prescribed officer to post up the entry or give intimation."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "OBJ_KN",
+        "topic": "Mutation objections",
+        "language": "Kannada",
+        "question": "ಭೂಮಿ ಮ್ಯೂಟೇಶನ್ ದಾಖಲೆಗೆ ಯಾರಾದರೂ ಆಕ್ಷೇಪಣೆ ಸಲ್ಲಿಸಿದರೆ ಏನಾಗುತ್ತದೆ ಮತ್ತು ಮ್ಯೂಟೇಶನ್ ಆದೇಶದ ವಿರುದ್ಧ ಮೇಲ್ಮನವಿ ಹೇಗೆ ಸಲ್ಲಿಸುವುದು?",
+        "expected_sections": [
+          "129",
+          "136"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 0.912,
+          "output": "If any objection is filed against a land mutation record, what is the procedure, and how is an appeal filed against a mutation order?",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "If any objection is filed against a land mutation record, what is the procedure, and how is an appeal filed against a mutation order?",
+        "retrieved_ids": [
+          "KLR_ACT_S135",
+          "KLR_ACT_S132",
+          "KLR_ACT_S129",
+          "KLR_ACT_S136",
+          "KLR_ACT_S130"
+        ],
+        "retrieved_sections": [
+          "135",
+          "132",
+          "129",
+          "136",
+          "130"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 6.666,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "135",
+            "132",
+            "129",
+            "136",
+            "130"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "If an objection is made to a mutation entry, the prescribed officer must enter the particulars of the objection in a Register of Disputed Cases. The officer holding the enquiry has the powers of a Revenue Officer under Chapter III. The order disposing of the objection is recorded in the Register of Mutations. A person affected by the order or a certified entry may appeal to a prescribed officer within 60 days of the communication of the order or knowledge of the entry, and the decision is final. A suit cannot be filed against the State Government for the entry itself, but a person aggrieved by the entry may file a suit against a person denying their title for a declaration of their right under the Specific Relief Act.",
+            "simple_explanation": "Objections to mutation records are recorded in a 'Register of Disputed Cases' and enquired into by a Revenue Officer. The final order is recorded in the 'Register of Mutations'. If you are affected by the order or a certified entry, you can appeal to a specific officer within 60 days, and that decision is final. You cannot sue the government to change the record, but you can sue someone else to prove your title to the land.",
+            "limitations": [
+              "The passages do not specify the exact procedure for filing an appeal (e.g., form, fee, or specific officer name).",
+              "The passages do not specify the procedure for filing a suit against a person denying title.",
+              "The passages do not provide details on the appeal process for orders under Chapter V."
+            ]
+          },
+          "checks": {
+            "language_ok": false,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "OBJ_KG",
+        "topic": "Mutation objections",
+        "language": "Kanglish",
+        "question": "Mutation entry ge yaaradaru objection hakidre enu aaguttade mattu mutation order mele appeal hege maaduvudu?",
+        "expected_sections": [
+          "129",
+          "136"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 0.8,
+          "output": "How to file an objection against a mutation entry and appeal against the mutation order?",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "How to file an objection against a mutation entry and appeal against the mutation order?",
+        "retrieved_ids": [
+          "KLR_ACT_S135",
+          "KLR_ACT_S136",
+          "KLR_ACT_S129",
+          "KLR_ACT_S132",
+          "SAKALA_MUTATION_EXTRACT"
+        ],
+        "retrieved_sections": [
+          "135",
+          "136",
+          "129",
+          "132",
+          "SAKALA_MUTATION_EXTRACT"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 4.107,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "135",
+            "136",
+            "129",
+            "132"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "The passages do not provide a specific procedure for filing an objection against a mutation entry. However, they state that if an objection is made to a prescribed officer, it is the officer's duty to enter the particulars of the objection in a Register of Disputed Cases. Regarding an appeal against a mutation order, Section 136 states that any person affected by an order may appeal to an officer prescribed by the State Government within 60 days of the communication of the order.",
+            "simple_explanation": "You can make an objection to the mutation entry to the officer, who will record it in a Disputed Cases register. If you are unhappy with the final order, you can appeal to a government officer within 60 days of receiving the order.",
+            "limitations": [
+              "The passages do not specify how to file an objection (e.g., online, in person, or in writing).",
+              "The passages do not specify the name of the officer to whom the appeal should be made.",
+              "The passages do not specify the procedure for filing the appeal."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      }
+    ],
+    "@cf/meta/llama-3.3-70b-instruct-fp8-fast": [
+      {
+        "id": "RTC_EN",
+        "topic": "RTC information",
+        "language": "English",
+        "question": "What information is recorded in a Record of Rights (RTC)?",
+        "expected_sections": [
+          "127"
+        ],
+        "normalization": {
+          "skipped": true,
+          "elapsed_s": 0.0
+        },
+        "retrieval_query": "What information is recorded in a Record of Rights (RTC)?",
+        "retrieved_ids": [
+          "KLR_ACT_S130",
+          "KLR_ACT_S129",
+          "KLR_ACT_S132",
+          "KLR_ACT_S127",
+          "KLR_ACT_S133"
+        ],
+        "retrieved_sections": [
+          "130",
+          "129",
+          "132",
+          "127",
+          "133"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 3.917,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "130",
+            "129",
+            "132",
+            "127",
+            "133"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "A Record of Rights (RTC) includes particulars such as the names of persons who are holders, occupants, owners, mortgagees, landlords or tenants of the land, the nature and extent of their respective interests, and the rent or revenue payable by or to any of such persons.",
+            "simple_explanation": "The Record of Rights is a document that records information about the rights and interests of individuals in a particular land or property.",
+            "limitations": [
+              "The provided passages do not specify all the details that may be included in a Record of Rights.",
+              "The passages only provide information about the Record of Rights as it pertains to the Karnataka Land Revenue Act, 1964, and may not be applicable to other contexts or jurisdictions."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "RTC_KN",
+        "topic": "RTC information",
+        "language": "Kannada",
+        "question": "ಹಕ್ಕುಗಳ ದಾಖಲೆಯಲ್ಲಿ (RTC / ಪಹಣಿ) ಯಾವ ವಿವರಗಳನ್ನು ದಾಖಲಿಸಲಾಗುತ್ತದೆ?",
+        "expected_sections": [
+          "127"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 4.109,
+          "output": "What details are recorded in the Record of Rights (RTC / Pahani)?",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "What details are recorded in the Record of Rights (RTC / Pahani)?",
+        "retrieved_ids": [
+          "KLR_ACT_S127",
+          "KLR_ACT_S129",
+          "KLR_ACT_S130",
+          "KLR_ACT_S132",
+          "KLR_ACT_S133"
+        ],
+        "retrieved_sections": [
+          "127",
+          "129",
+          "130",
+          "132",
+          "133"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 17.679,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "127",
+            "129",
+            "130",
+            "132",
+            "133"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "ಹಕ್ಕುಗಳ ದಾಖಲೆಯಲ್ಲಿ (RTC / ಪಹಣಿ) ಕೆಳಗಿನ ವಿವರಗಳನ್ನು ದಾಖಲಿಸಲಾಗುತ್ತದೆ: ಭೂಮಿಯ ಹಿಡಿದಿರುವವರ, ವಸಾಹತುದಾರರ, ಮಾಲೀಕರ, ಸಾಲದಾರರ, ಭೂಮಾಲೀಕರ ಅಥವಾ ಬಾಡಿಗೆದಾರರ ಹೆಸರುಗಳು, ಅವರ ಪ್ರತಿಯೊಂದು ಹಿತಾಸಕ್ತಿಯ ಸ್ವರೂಪ ಮತ್ತು ವಿಸ್ತಾರ, ಅವರ ಮೇಲೆ ಅಥವಾ ಅವರಿಂದ ಪಾವತಿಸಬೇಕಾದ ಬಾಡಿಗೆ ಅಥವಾ ಆದಾಯ, ಮತ್ತು ಇತರ ವಿವರಗಳು.",
+            "simple_explanation": "ಹಕ್ಕುಗಳ ದಾಖಲೆಯು ಭೂಮಿಯ ಮಾಲೀಕತ್ವ, ಬಾಡಿಗೆ, ಸಾಲ, ಮತ್ತು ಇತರ ಹಿತಾಸಕ್ತಿಗಳ ಬಗ್ಗೆ ಮಾಹಿತಿಯನ್ನು ಒಳಗೊಂಡಿರುತ್ತದೆ.",
+            "limitations": [
+              "ವಿವರಗಳು ಕಾನೂನು ಪ್ರಕಾರ ಮಾತ್ರ ದಾಖಲಿಸಲ್ಪಡುತ್ತವೆ",
+              "ದಾಖಲೆಯಲ್ಲಿನ ವಿವರಗಳು ಸರಿಯಾಗಿರಬೇಕು",
+              "ದಾಖಲೆಯನ್ನು ನಿರ್ದಿಷ್ಟ ಅಧಿಕಾರಿಗಳು ಮಾತ್ರ ನಿರ್ವಹಿಸಬಹುದು"
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 304,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "RTC_KG",
+        "topic": "RTC information",
+        "language": "Kanglish",
+        "question": "RTC athava pahaniyalli yava vivaragalu record aaguttave?",
+        "expected_sections": [
+          "127"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 0.937,
+          "output": "What details are recorded in the Record of Rights (RTC) or Pahani?",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "What details are recorded in the Record of Rights (RTC) or Pahani?",
+        "retrieved_ids": [
+          "KLR_ACT_S127",
+          "KLR_ACT_S130",
+          "KLR_ACT_S129",
+          "KLR_ACT_S132",
+          "KLR_ACT_S133"
+        ],
+        "retrieved_sections": [
+          "127",
+          "130",
+          "129",
+          "132",
+          "133"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 5.017,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "127",
+            "130",
+            "129",
+            "132",
+            "133"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "Record of Rights (RTC) or Pahani includes particulars such as names of persons, nature and extent of interest, rent or revenue payable, and other prescribed particulars.",
+            "simple_explanation": "The Record of Rights (RTC) or Pahani is a document that records details about land ownership, including the names of landholders, the type of land, and any rights or interests associated with it.",
+            "limitations": [
+              "The provided source passages only discuss the Record of Rights (RTC) or Pahani in the context of the Karnataka Land Revenue Act, 1964.",
+              "The passages do not provide information on the current status or updates to the Act.",
+              "The details recorded in the Record of Rights (RTC) or Pahani may vary depending on the specific provisions of the Act and other relevant laws."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "INH_EN",
+        "topic": "Inheritance and mutation",
+        "language": "English",
+        "question": "My father passed away. How is inheritance of his agricultural land reported and reflected in the RTC?",
+        "expected_sections": [
+          "128",
+          "129"
+        ],
+        "normalization": {
+          "skipped": true,
+          "elapsed_s": 0.0
+        },
+        "retrieval_query": "My father passed away. How is inheritance of his agricultural land reported and reflected in the RTC?",
+        "retrieved_ids": [
+          "KLR_ACT_S128",
+          "KLR_ACT_S136",
+          "KLR_ACT_S135",
+          "KLR_ACT_S130",
+          "KLR_ACT_S129"
+        ],
+        "retrieved_sections": [
+          "128",
+          "136",
+          "135",
+          "130",
+          "129"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 8.132,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "128",
+            "136",
+            "135",
+            "130",
+            "129"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "The inheritance of agricultural land should be reported to the prescribed officer of the village within three months from the date of acquisition, and the officer shall enter the report in the Register of Mutations.",
+            "simple_explanation": "When a person acquires agricultural land through inheritance, they must report it to the village officer, who will then update the records.",
+            "limitations": [
+              "The passages do not specify the exact process for reflecting the inheritance in the RTC (Record of Tenancy and Crop Inspection) after reporting.",
+              "The passages do not provide information on how to handle cases where the inheritance is disputed or complex.",
+              "The passages assume that the reader is familiar with the relevant laws and procedures in Karnataka, India."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "INH_KN",
+        "topic": "Inheritance and mutation",
+        "language": "Kannada",
+        "question": "ನನ್ನ ತಂದೆ ನಿಧನರಾಗಿದ್ದಾರೆ. ಅವರ ಕೃಷಿ ಭೂಮಿಯ ವಾರಸುದಾರಿಕೆ ಹಕ್ಕನ್ನು ಹೇಗೆ ವರದಿ ಮಾಡಬೇಕು ಮತ್ತು RTC ಯಲ್ಲಿ ಹೇಗೆ ನಮೂದಿಸಲಾಗುತ್ತದೆ?",
+        "expected_sections": [
+          "128",
+          "129"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 1.719,
+          "output": "How to report inheritance right of my deceased father's agricultural land and get it mutated in the Record of Rights (RTC) under section 128 of the Karnataka Land Revenue Act.",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "How to report inheritance right of my deceased father's agricultural land and get it mutated in the Record of Rights (RTC) under section 128 of the Karnataka Land Revenue Act.",
+        "retrieved_ids": [
+          "KLR_ACT_S128",
+          "KLR_ACT_S129",
+          "KLR_ACT_S131",
+          "KLR_ACT_S132",
+          "KLR_ACT_S130"
+        ],
+        "retrieved_sections": [
+          "128",
+          "129",
+          "131",
+          "132",
+          "130"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": false,
+        "answer": {
+          "attempted": false
+        }
+      },
+      {
+        "id": "INH_KG",
+        "topic": "Inheritance and mutation",
+        "language": "Kanglish",
+        "question": "Nanna tande teerikondiddare. Avara krishi bhoomiya varasudarike hakku report maadi RTC yalli hege mutation aaguttade?",
+        "expected_sections": [
+          "128",
+          "129"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 1.508,
+          "output": "Can a mutation in the Record of Rights (RTC) be made in favor of the heir of the deceased owner of agricultural land, and what is the procedure for reporting and verifying the inheritance rights in the land revenue records of Karnataka?",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "Can a mutation in the Record of Rights (RTC) be made in favor of the heir of the deceased owner of agricultural land, and what is the procedure for reporting and verifying the inheritance rights in the land revenue records of Karnataka?",
+        "retrieved_ids": [
+          "KLR_ACT_S129",
+          "KLR_ACT_S128",
+          "KLR_ACT_S132",
+          "KLR_ACT_S127",
+          "KLR_ACT_S133"
+        ],
+        "retrieved_sections": [
+          "129",
+          "128",
+          "132",
+          "127",
+          "133"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 5.873,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "129",
+            "128",
+            "132",
+            "127",
+            "133"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "The passages do not explicitly state the procedure for reporting and verifying inheritance rights in the land revenue records of Karnataka for the heir of a deceased owner of agricultural land.",
+            "simple_explanation": "The passages discuss the registration of mutations, record of rights, and certified copies of records, but do not provide a clear procedure for reporting and verifying inheritance rights for the heir of a deceased owner of agricultural land.",
+            "limitations": [
+              "The passages do not explicitly address the specific scenario of a deceased owner's heir.",
+              "The passages focus on the general process of registering mutations and maintaining records of rights.",
+              "The passages do not provide a step-by-step guide for reporting and verifying inheritance rights."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "OBJ_EN",
+        "topic": "Mutation objections",
+        "language": "English",
+        "question": "What happens when someone objects to a mutation entry or wants to appeal a mutation order?",
+        "expected_sections": [
+          "129",
+          "136"
+        ],
+        "normalization": {
+          "skipped": true,
+          "elapsed_s": 0.0
+        },
+        "retrieval_query": "What happens when someone objects to a mutation entry or wants to appeal a mutation order?",
+        "retrieved_ids": [
+          "KLR_ACT_S136",
+          "KLR_ACT_S132",
+          "KLR_ACT_S129",
+          "SAKALA_MUTATION_EXTRACT",
+          "KLR_ACT_S135"
+        ],
+        "retrieved_sections": [
+          "136",
+          "132",
+          "129",
+          "SAKALA_MUTATION_EXTRACT",
+          "135"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 3.415,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "136",
+            "132",
+            "129",
+            "135"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "Any person affected by an order made under sub-section (4) or an entry certified under sub-section (6) of section 129 may, within a period of sixty days from the date of communication of the order or the knowledge of the entry certified, appeal to such officer as may be prescribed by the State Government in this behalf.",
+            "simple_explanation": "If someone objects to a mutation entry or wants to appeal a mutation order, they can appeal to a prescribed officer within sixty days.",
+            "limitations": [
+              "The provisions of Chapter V shall not apply to any decision or order under this Chapter.",
+              "The decision of the prescribed officer shall be final.",
+              "No order shall be passed except after hearing the party who would be adversely affected by such order."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "OBJ_KN",
+        "topic": "Mutation objections",
+        "language": "Kannada",
+        "question": "ಭೂಮಿ ಮ್ಯೂಟೇಶನ್ ದಾಖಲೆಗೆ ಯಾರಾದರೂ ಆಕ್ಷೇಪಣೆ ಸಲ್ಲಿಸಿದರೆ ಏನಾಗುತ್ತದೆ ಮತ್ತು ಮ್ಯೂಟೇಶನ್ ಆದೇಶದ ವಿರುದ್ಧ ಮೇಲ್ಮನವಿ ಹೇಗೆ ಸಲ್ಲಿಸುವುದು?",
+        "expected_sections": [
+          "129",
+          "136"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 2.466,
+          "output": "If someone files an objection to a land mutation record, what happens and how can an appeal be filed against the mutation order under Section 136 of the Karnataka Land Revenue Act, specifically in relation to the Record of Rights (RTC) and inheritance, following the prescribed procedure for filing an objection and subsequent appeal?",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "If someone files an objection to a land mutation record, what happens and how can an appeal be filed against the mutation order under Section 136 of the Karnataka Land Revenue Act, specifically in relation to the Record of Rights (RTC) and inheritance, following the prescribed procedure for filing an objection and subsequent appeal?",
+        "retrieved_ids": [
+          "KLR_ACT_S136",
+          "KLR_ACT_S132",
+          "KLR_ACT_S129",
+          "KLR_ACT_S135",
+          "KLR_ACT_S127"
+        ],
+        "retrieved_sections": [
+          "136",
+          "132",
+          "129",
+          "135",
+          "127"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": false,
+        "answer": {
+          "attempted": false
+        }
+      },
+      {
+        "id": "OBJ_KG",
+        "topic": "Mutation objections",
+        "language": "Kanglish",
+        "question": "Mutation entry ge yaaradaru objection hakidre enu aaguttade mattu mutation order mele appeal hege maaduvudu?",
+        "expected_sections": [
+          "129",
+          "136"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 1.042,
+          "output": "Who can file an objection to a mutation entry and how can an appeal be made against a mutation order?",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "Who can file an objection to a mutation entry and how can an appeal be made against a mutation order?",
+        "retrieved_ids": [
+          "KLR_ACT_S136",
+          "KLR_ACT_S129",
+          "KLR_ACT_S135",
+          "KLR_ACT_S132",
+          "KLR_ACT_S133"
+        ],
+        "retrieved_sections": [
+          "136",
+          "129",
+          "135",
+          "132",
+          "133"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 5.511,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "136",
+            "129",
+            "135",
+            "132",
+            "133"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "Any person affected by an order made under sub-section (4) of section 129 or an entry certified under sub-section (6) of section 129 may file an objection to a mutation entry. An appeal against a mutation order can be made to the prescribed officer within sixty days from the date of communication of the order or the knowledge of the entry certified.",
+            "simple_explanation": "Objections to mutation entries can be filed by affected persons, and appeals against mutation orders can be made to the prescribed officer within a specified timeframe.",
+            "limitations": [
+              "The passages do not specify who the prescribed officer is.",
+              "The passages do not provide details on the procedure for filing objections or appeals beyond the timeframe and the officer to whom they should be made.",
+              "The passages do not discuss the grounds on which objections or appeals can be made."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      }
+    ],
+    "@cf/meta/llama-4-scout-17b-16e-instruct": [
+      {
+        "id": "RTC_EN",
+        "topic": "RTC information",
+        "language": "English",
+        "question": "What information is recorded in a Record of Rights (RTC)?",
+        "expected_sections": [
+          "127"
+        ],
+        "normalization": {
+          "skipped": true,
+          "elapsed_s": 0.0
+        },
+        "retrieval_query": "What information is recorded in a Record of Rights (RTC)?",
+        "retrieved_ids": [
+          "KLR_ACT_S130",
+          "KLR_ACT_S129",
+          "KLR_ACT_S132",
+          "KLR_ACT_S127",
+          "KLR_ACT_S133"
+        ],
+        "retrieved_sections": [
+          "130",
+          "129",
+          "132",
+          "127",
+          "133"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 9.116,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "130",
+            "129",
+            "132",
+            "127",
+            "133"
+          ],
+          "json_valid": false,
+          "parse_error": "JSONDecodeError",
+          "raw_preview": "```json\n{\n  \"direct_answer\": \"The Record of Rights (RTC) includes the following particulars: \n  - names of persons who are holders, occupants, owners, mortgagees, landlords or tenants of the land or assignees of the rent or revenue thereof\n  - nature and extent of the respective interest of such per"
+        }
+      },
+      {
+        "id": "RTC_KN",
+        "topic": "RTC information",
+        "language": "Kannada",
+        "question": "ಹಕ್ಕುಗಳ ದಾಖಲೆಯಲ್ಲಿ (RTC / ಪಹಣಿ) ಯಾವ ವಿವರಗಳನ್ನು ದಾಖಲಿಸಲಾಗುತ್ತದೆ?",
+        "expected_sections": [
+          "127"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 1.662,
+          "output": "What details are recorded in the Record of Rights (RTC/Pahani) ?",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "What details are recorded in the Record of Rights (RTC/Pahani) ?",
+        "retrieved_ids": [
+          "KLR_ACT_S127",
+          "KLR_ACT_S129",
+          "KLR_ACT_S130",
+          "KLR_ACT_S132",
+          "KLR_ACT_S133"
+        ],
+        "retrieved_sections": [
+          "127",
+          "129",
+          "130",
+          "132",
+          "133"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 8.761,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "127",
+            "129",
+            "130",
+            "132",
+            "133"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "The Record of Rights (RTC/Pahani) contains details of land ownership and interests, including names of holders, occupants, owners, mortgagees, landlords, or tenants, as well as the nature and extent of their interests and conditions or liabilities.",
+            "simple_explanation": "The Record of Rights (RTC/Pahani) is a document that records the rights and interests of various individuals or entities in a village. It includes information such as the names of landholders, occupants, owners, mortgagees, landlords, or tenants, and the nature and extent of their interests. The record also notes any conditions or liabilities associated with these interests, as well as the rent or revenue payable.",
+            "limitations": [
+              "The passages do not provide information on the current process of obtaining or updating an RTC/Pahani.",
+              "The passages do not provide information on the fees or deadlines associated with the Record of Rights.",
+              "The passages do not provide information on the administrative procedures for accessing or correcting the Record of Rights."
+            ]
+          },
+          "checks": {
+            "language_ok": false,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "RTC_KG",
+        "topic": "RTC information",
+        "language": "Kanglish",
+        "question": "RTC athava pahaniyalli yava vivaragalu record aaguttave?",
+        "expected_sections": [
+          "127"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 1.568,
+          "output": "What details are recorded in the Record of Rights (RTC) or Pahani in Karnataka?",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "What details are recorded in the Record of Rights (RTC) or Pahani in Karnataka?",
+        "retrieved_ids": [
+          "KLR_ACT_S127",
+          "KLR_ACT_S129",
+          "KLR_ACT_S130",
+          "KLR_ACT_S132",
+          "KLR_ACT_S133"
+        ],
+        "retrieved_sections": [
+          "127",
+          "129",
+          "130",
+          "132",
+          "133"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 14.181,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "127",
+            "129",
+            "130",
+            "132",
+            "133"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "The Record of Rights (RTC) or Pahani in Karnataka records the following details: \n- Names of persons who are holders, occupants, owners, mortgagees, landlords, or tenants of the land or assignees of the rent or revenue thereof;\n- Nature and extent of the respective interest of such persons and the conditions or liabilities (if any) attaching thereto;\n- Rent or revenue (if any) payable by or to any of such persons;\n- Such other particulars as may be prescribed.",
+            "simple_explanation": "The Record of Rights (RTC) or Pahani is a document that contains information about the land and its occupants. It includes details such as the names of landholders, the nature and extent of their interests, and any liabilities or conditions attached to their interests. The record also includes information about rent or revenue payable to or by landholders.",
+            "limitations": [
+              "The passages do not provide information on the current process of obtaining or updating the Record of Rights.",
+              "The passages do not provide information on the fees or deadlines associated with the Record of Rights.",
+              "The passages do not provide information on the administrative procedures for accessing or modifying the Record of Rights."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "INH_EN",
+        "topic": "Inheritance and mutation",
+        "language": "English",
+        "question": "My father passed away. How is inheritance of his agricultural land reported and reflected in the RTC?",
+        "expected_sections": [
+          "128",
+          "129"
+        ],
+        "normalization": {
+          "skipped": true,
+          "elapsed_s": 0.0
+        },
+        "retrieval_query": "My father passed away. How is inheritance of his agricultural land reported and reflected in the RTC?",
+        "retrieved_ids": [
+          "KLR_ACT_S128",
+          "KLR_ACT_S136",
+          "KLR_ACT_S135",
+          "KLR_ACT_S130",
+          "KLR_ACT_S129"
+        ],
+        "retrieved_sections": [
+          "128",
+          "136",
+          "135",
+          "130",
+          "129"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 7.731,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "128",
+            "136",
+            "135",
+            "130",
+            "129"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "The Karnataka Land Revenue Act, 1964 requires any person acquiring rights to land, including inheritance, to report to the prescribed officer within three months. The prescribed officer will then make an entry in the Register of Mutations, which will be certified and transferred to the Record of Rights.",
+            "simple_explanation": "When the owner of agricultural land passes away, the person inheriting the land must report this change to the prescribed officer within three months. The officer will then update the Register of Mutations and eventually the Record of Rights. This process is part of the procedure for reflecting changes in land ownership in the Revenue and Land Records (RTC).",
+            "limitations": [
+              "The passages do not provide information on the current procedure for reporting inheritance of agricultural land or the current process for updating the RTC.",
+              "The passages do not provide information on fees, deadlines, office names, contact details, or section numbers."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "INH_KN",
+        "topic": "Inheritance and mutation",
+        "language": "Kannada",
+        "question": "ನನ್ನ ತಂದೆ ನಿಧನರಾಗಿದ್ದಾರೆ. ಅವರ ಕೃಷಿ ಭೂಮಿಯ ವಾರಸುದಾರಿಕೆ ಹಕ್ಕನ್ನು ಹೇಗೆ ವರದಿ ಮಾಡಬೇಕು ಮತ್ತು RTC ಯಲ್ಲಿ ಹೇಗೆ ನಮೂದಿಸಲಾಗುತ್ತದೆ?",
+        "expected_sections": [
+          "128",
+          "129"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 2.082,
+          "output": "Here is a concise English legal retrieval query:\n\n\"How to report inheritance of agricultural land and update the Record of Rights (RTC) after the demise of the landowner, specifically regarding mutation, and what is the procedure for filing an appeal or objection under the relevant Karnataka land revenue laws, such as Section _______ of the Karnataka Land Revenue Act?\"",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "Here is a concise English legal retrieval query:\n\n\"How to report inheritance of agricultural land and update the Record of Rights (RTC) after the demise of the landowner, specifically regarding mutation, and what is the procedure for filing an appeal or objection under the relevant Karnataka land revenue laws, such as Section _______ of the Karnataka Land Revenue Act?\"",
+        "retrieved_ids": [
+          "KLR_ACT_S132",
+          "KLR_ACT_S129",
+          "KLR_ACT_S128",
+          "KLR_ACT_S136",
+          "KLR_ACT_S130"
+        ],
+        "retrieved_sections": [
+          "132",
+          "129",
+          "128",
+          "136",
+          "130"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 8.802,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "132",
+            "129",
+            "128",
+            "136",
+            "130"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "The Karnataka Land Revenue Act, 1964, provides procedures for reporting the inheritance of agricultural land and updating the Record of Rights (RTC).",
+            "simple_explanation": "When a person acquires a right in land by succession, survivorship, inheritance, partition, purchase, mortgage, gift, lease, or otherwise, they must report it to the prescribed officer within three months. The prescribed officer will then enter the information in the Register of Mutations. If there are objections to the entry, they will be recorded in a Register of Disputed Cases and disposed of by the prescribed officer. The Deputy Commissioner may also examine records and pass orders as needed.",
+            "limitations": [
+              "The passages do not provide information on the specific sections of the Karnataka Land Revenue Act that deal with mutation.",
+              "The passages do not provide information on administrative procedures, next steps, fees, deadlines, office names, contact details, or citations not explicitly present in the supplied passages or source metadata.",
+              "The passages do not provide information on the currentness of the law."
+            ]
+          },
+          "checks": {
+            "language_ok": false,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "INH_KG",
+        "topic": "Inheritance and mutation",
+        "language": "Kanglish",
+        "question": "Nanna tande teerikondiddare. Avara krishi bhoomiya varasudarike hakku report maadi RTC yalli hege mutation aaguttade?",
+        "expected_sections": [
+          "128",
+          "129"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 2.044,
+          "output": "Here is the English query:\n\n\"How is mutation effected in the Record of Rights (RTC) regarding agricultural land inheritance rights, and what is the procedure for filing an appeal or objection under the Karnataka Land Revenue Act, specifically under which section?\"",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "Here is the English query:\n\n\"How is mutation effected in the Record of Rights (RTC) regarding agricultural land inheritance rights, and what is the procedure for filing an appeal or objection under the Karnataka Land Revenue Act, specifically under which section?\"",
+        "retrieved_ids": [
+          "KLR_ACT_S132",
+          "KLR_ACT_S129",
+          "KLR_ACT_S128",
+          "KLR_ACT_S135",
+          "KLR_ACT_S133"
+        ],
+        "retrieved_sections": [
+          "132",
+          "129",
+          "128",
+          "135",
+          "133"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 10.617,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "132",
+            "129",
+            "128",
+            "135",
+            "133"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "The Karnataka Land Revenue Act, 1964, sections 128, 129, and 132 provide procedures for reporting and registering mutations in the Record of Rights (RTC) and Register of Mutations. When a person acquires a right in land by succession, survivorship, inheritance, partition, purchase, mortgage, gift, lease, or otherwise, they must report it to the prescribed officer within three months. The prescribed officer will then enter the report in the Register of Mutations and post a copy in a conspicuous place in the chavadi. If there are objections to the entry, they will be entered in a Register of Disputed Cases and enquired into. Certified copies of records must be annexed to plaints or applications relating to land.",
+            "simple_explanation": "Mutation in the Record of Rights (RTC) regarding agricultural land inheritance rights is effected by reporting the acquisition of rights to the prescribed officer. The officer will enter the report in the Register of Mutations and post a copy in the chavadi. Objections can be made, and if so, they will be enquired into. Certified copies of records must be annexed to plaints or applications relating to land.",
+            "limitations": [
+              "The passages do not provide information on the specific procedure for filing an appeal or objection under the Karnataka Land Revenue Act.",
+              "The passages do not mention the section under which the appeal or objection is filed.",
+              "The passages do not provide information on administrative procedures, next steps, fees, deadlines, office names, contact details, or citations."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "OBJ_EN",
+        "topic": "Mutation objections",
+        "language": "English",
+        "question": "What happens when someone objects to a mutation entry or wants to appeal a mutation order?",
+        "expected_sections": [
+          "129",
+          "136"
+        ],
+        "normalization": {
+          "skipped": true,
+          "elapsed_s": 0.0
+        },
+        "retrieval_query": "What happens when someone objects to a mutation entry or wants to appeal a mutation order?",
+        "retrieved_ids": [
+          "KLR_ACT_S136",
+          "KLR_ACT_S132",
+          "KLR_ACT_S129",
+          "SAKALA_MUTATION_EXTRACT",
+          "KLR_ACT_S135"
+        ],
+        "retrieved_sections": [
+          "136",
+          "132",
+          "129",
+          "SAKALA_MUTATION_EXTRACT",
+          "135"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 14.684,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "136",
+            "132",
+            "129",
+            "135"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "When someone objects to a mutation entry or wants to appeal a mutation order, the objection is entered in a Register of Disputed Cases. The prescribed officer then enquires into the objection and disposes of it. If the person is affected by an order made under sub-section (4) or an entry certified under sub-section (6) of section 129, they may appeal to an officer prescribed by the State Government within 60 days.",
+            "simple_explanation": "The process for objecting to a mutation entry or appealing a mutation order involves the following steps: 1) The objection is entered in a Register of Disputed Cases. 2) The prescribed officer enquires into the objection and disposes of it. 3) If the person is affected by an order or entry, they may appeal to a prescribed officer within 60 days.",
+            "limitations": [
+              "The passages do not provide information on the specific officer or authority that will be handling the appeal or objection in all cases.",
+              "The passages do not provide information on the fees or procedures for filing an appeal or objection."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "OBJ_KN",
+        "topic": "Mutation objections",
+        "language": "Kannada",
+        "question": "ಭೂಮಿ ಮ್ಯೂಟೇಶನ್ ದಾಖಲೆಗೆ ಯಾರಾದರೂ ಆಕ್ಷೇಪಣೆ ಸಲ್ಲಿಸಿದರೆ ಏನಾಗುತ್ತದೆ ಮತ್ತು ಮ್ಯೂಟೇಶನ್ ಆದೇಶದ ವಿರುದ್ಧ ಮೇಲ್ಮನವಿ ಹೇಗೆ ಸಲ್ಲಿಸುವುದು?",
+        "expected_sections": [
+          "129",
+          "136"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 2.078,
+          "output": "What happens when a person files an objection to a land mutation entry and how to file an appeal against a mutation order under the Karnataka Land Revenue Act, specifically sections related to mutation, Record of Rights (RTC), and appeal processes?",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "What happens when a person files an objection to a land mutation entry and how to file an appeal against a mutation order under the Karnataka Land Revenue Act, specifically sections related to mutation, Record of Rights (RTC), and appeal processes?",
+        "retrieved_ids": [
+          "KLR_ACT_S136",
+          "KLR_ACT_S129",
+          "KLR_ACT_S135",
+          "KLR_ACT_S132",
+          "KLR_ACT_S128"
+        ],
+        "retrieved_sections": [
+          "136",
+          "129",
+          "135",
+          "132",
+          "128"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 12.146,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "136",
+            "129",
+            "135",
+            "132",
+            "128"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "When a person files an objection to a land mutation entry, the prescribed officer enters the objection in a Register of Disputed Cases and enquires into it. The officer then disposes of the objection and records the order in the Register of Mutations. If a person is affected by an order made under section 129(4) or an entry certified under section 129(6), they may appeal to a prescribed officer within 60 days.",
+            "simple_explanation": "If someone objects to a land mutation entry, the objection is recorded and investigated. An appeal against a mutation order can be filed with a prescribed officer within 60 days if the person is affected by the order or entry.",
+            "limitations": [
+              "The passages do not specify who the prescribed officer is or how to find out.",
+              "The passages do not provide the procedure for filing an objection or appeal beyond what is mentioned.",
+              "The passages do not mention fees or deadlines beyond the 60-day appeal window."
+            ]
+          },
+          "checks": {
+            "language_ok": false,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "OBJ_KG",
+        "topic": "Mutation objections",
+        "language": "Kanglish",
+        "question": "Mutation entry ge yaaradaru objection hakidre enu aaguttade mattu mutation order mele appeal hege maaduvudu?",
+        "expected_sections": [
+          "129",
+          "136"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 2.352,
+          "output": "What is the procedure for filing an appeal against a mutation order when an objection is raised regarding a mutation entry, and under which section of the Karnataka Land Revenue Act can it be done?",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "What is the procedure for filing an appeal against a mutation order when an objection is raised regarding a mutation entry, and under which section of the Karnataka Land Revenue Act can it be done?",
+        "retrieved_ids": [
+          "KLR_ACT_S132",
+          "KLR_ACT_S129",
+          "KLR_ACT_S135",
+          "KLR_ACT_S136",
+          "KLR_ACT_S133"
+        ],
+        "retrieved_sections": [
+          "132",
+          "129",
+          "135",
+          "136",
+          "133"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 12.198,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "132",
+            "129",
+            "135",
+            "136",
+            "133"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "Section 136 of the Karnataka Land Revenue Act, 1964, provides for an appeal against an order made under sub-section (4) of section 129 or an entry certified under sub-section (6) of section 129. Any person affected by such an order or entry may appeal to an officer prescribed by the State Government within sixty days from the date of communication of the order or the knowledge of the entry certified.",
+            "simple_explanation": "If an objection is raised regarding a mutation entry and it is not resolved, the prescribed officer will enter the particulars of the objection in a Register of Disputed Cases. The objections will be enquired into and disposed of by such officer and in such manner as may be prescribed. If a person is affected by an order made under sub-section (4) of section 129 or an entry certified under sub-section (6) of section 129, they may appeal to an officer prescribed by the State Government within sixty days.",
+            "limitations": [
+              "The passages do not provide information on the specific officer to whom the appeal should be made.",
+              "The passages do not provide information on the procedure for filing the appeal.",
+              "The passages do not provide information on the fees, if any, required for filing the appeal."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      }
+    ],
+    "@cf/mistralai/mistral-small-3.1-24b-instruct": [
+      {
+        "id": "RTC_EN",
+        "topic": "RTC information",
+        "language": "English",
+        "question": "What information is recorded in a Record of Rights (RTC)?",
+        "expected_sections": [
+          "127"
+        ],
+        "normalization": {
+          "skipped": true,
+          "elapsed_s": 0.0
+        },
+        "retrieval_query": "What information is recorded in a Record of Rights (RTC)?",
+        "retrieved_ids": [
+          "KLR_ACT_S130",
+          "KLR_ACT_S129",
+          "KLR_ACT_S132",
+          "KLR_ACT_S127",
+          "KLR_ACT_S133"
+        ],
+        "retrieved_sections": [
+          "130",
+          "129",
+          "132",
+          "127",
+          "133"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 5.01,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "130",
+            "129",
+            "132",
+            "127",
+            "133"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "The Record of Rights includes the names of persons who are holders, occupants, owners, mortgagees, landlords or tenants of the land or assignees of the rent or revenue thereof; the nature and extent of the respective interest of such persons and the conditions or liabilities (if any) attaching thereto; the rent of revenue (if any) payable by or to any of such persons; and such other particulars as may be prescribed.",
+            "simple_explanation": "The Record of Rights (RTC) is a document that records details about land ownership and related information. It includes the names of people who have rights over the land, the type and extent of their rights, any conditions or liabilities, and the rent or revenue associated with the land.",
+            "limitations": [
+              "The passages do not specify what other particulars may be prescribed.",
+              "The passages do not provide details about how the Record of Rights is maintained or updated.",
+              "The passages do not explain how to access or obtain a copy of the Record of Rights."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "RTC_KN",
+        "topic": "RTC information",
+        "language": "Kannada",
+        "question": "ಹಕ್ಕುಗಳ ದಾಖಲೆಯಲ್ಲಿ (RTC / ಪಹಣಿ) ಯಾವ ವಿವರಗಳನ್ನು ದಾಖಲಿಸಲಾಗುತ್ತದೆ?",
+        "expected_sections": [
+          "127"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 0.919,
+          "output": "What details are recorded in the Record of Rights (RTC / Pahani)?",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "What details are recorded in the Record of Rights (RTC / Pahani)?",
+        "retrieved_ids": [
+          "KLR_ACT_S127",
+          "KLR_ACT_S129",
+          "KLR_ACT_S130",
+          "KLR_ACT_S132",
+          "KLR_ACT_S133"
+        ],
+        "retrieved_sections": [
+          "127",
+          "129",
+          "130",
+          "132",
+          "133"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 6.079,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "127",
+            "129",
+            "130",
+            "132",
+            "133"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "The Record of Rights (RTC / Pahani) includes the names of persons who are holders, occupants, owners, mortgagees, landlords or tenants of the land or assignees of the rent or revenue thereof; the nature and extent of the respective interest of such persons and the conditions or liabilities (if any) attaching thereto; the rent of revenue (if any) payable by or to any of such persons; and such other particulars as may be prescribed.",
+            "simple_explanation": "The Record of Rights (RTC / Pahani) is a document that records details about who owns or uses the land, the type and extent of their rights, any conditions or liabilities related to those rights, and the rent or revenue associated with the land. It also includes any additional details that are required by the law.",
+            "limitations": [
+              "The passages do not specify what other particulars may be prescribed.",
+              "The passages do not provide details about how the Record of Rights is updated or maintained.",
+              "The passages do not explain what happens if there is a dispute about the information in the Record of Rights."
+            ]
+          },
+          "checks": {
+            "language_ok": false,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "RTC_KG",
+        "topic": "RTC information",
+        "language": "Kanglish",
+        "question": "RTC athava pahaniyalli yava vivaragalu record aaguttave?",
+        "expected_sections": [
+          "127"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 2.469,
+          "output": "How can I access details of discrepancies in the Record of Rights, Tenancy and Crops (RTC) or mutation register?",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "How can I access details of discrepancies in the Record of Rights, Tenancy and Crops (RTC) or mutation register?",
+        "retrieved_ids": [
+          "KLR_ACT_S129",
+          "KLR_ACT_S132",
+          "KLR_ACT_S128",
+          "KLR_ACT_S134",
+          "KLR_ACT_S133"
+        ],
+        "retrieved_sections": [
+          "129",
+          "132",
+          "128",
+          "134",
+          "133"
+        ],
+        "expected_hit": false,
+        "all_expected_hit": false,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 4.019,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "129",
+            "132",
+            "128",
+            "134",
+            "133"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "You can access details of discrepancies in the Record of Rights, Tenancy and Crops (RTC) or mutation register by checking the Register of Disputed Cases. This register contains objections made to entries in the Register of Mutations.",
+            "simple_explanation": "If there are any disputes or objections regarding entries in the RTC or mutation register, they are recorded in the Register of Disputed Cases. You can check this register to find details of such discrepancies.",
+            "limitations": [
+              "The passages do not specify how to physically access or request information from the Register of Disputed Cases.",
+              "The passages do not provide details on what specific information is recorded in the Register of Disputed Cases beyond objections to entries.",
+              "The passages do not explain the process for resolving disputes recorded in the Register of Disputed Cases."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "INH_EN",
+        "topic": "Inheritance and mutation",
+        "language": "English",
+        "question": "My father passed away. How is inheritance of his agricultural land reported and reflected in the RTC?",
+        "expected_sections": [
+          "128",
+          "129"
+        ],
+        "normalization": {
+          "skipped": true,
+          "elapsed_s": 0.0
+        },
+        "retrieval_query": "My father passed away. How is inheritance of his agricultural land reported and reflected in the RTC?",
+        "retrieved_ids": [
+          "KLR_ACT_S128",
+          "KLR_ACT_S136",
+          "KLR_ACT_S135",
+          "KLR_ACT_S130",
+          "KLR_ACT_S129"
+        ],
+        "retrieved_sections": [
+          "128",
+          "136",
+          "135",
+          "130",
+          "129"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 4.519,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "128",
+            "136",
+            "135",
+            "130",
+            "129"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "The person who inherits the agricultural land must report the acquisition of the right to the prescribed officer of the village within three months from the date of acquisition. The prescribed officer will then enter this report in the Register of Mutations. After certification, the entry will be transferred to the Record of Rights.",
+            "simple_explanation": "When you inherit agricultural land, you need to inform the village officer within three months. The officer will record this in a mutation register. Once verified, this information will be updated in the official land records.",
+            "limitations": [
+              "The passages do not specify what documents are required to report the inheritance.",
+              "The passages do not explain what happens if there are multiple heirs.",
+              "The passages do not describe the process if there is a dispute regarding the inheritance.",
+              "The passages do not provide information on how to update the patta book."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "INH_KN",
+        "topic": "Inheritance and mutation",
+        "language": "Kannada",
+        "question": "ನನ್ನ ತಂದೆ ನಿಧನರಾಗಿದ್ದಾರೆ. ಅವರ ಕೃಷಿ ಭೂಮಿಯ ವಾರಸುದಾರಿಕೆ ಹಕ್ಕನ್ನು ಹೇಗೆ ವರದಿ ಮಾಡಬೇಕು ಮತ್ತು RTC ಯಲ್ಲಿ ಹೇಗೆ ನಮೂದಿಸಲಾಗುತ್ತದೆ?",
+        "expected_sections": [
+          "128",
+          "129"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 0.948,
+          "output": "How do I record the inheritance of my deceased father's agricultural land and get it entered in the Record of Rights (RTC)?",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "How do I record the inheritance of my deceased father's agricultural land and get it entered in the Record of Rights (RTC)?",
+        "retrieved_ids": [
+          "KLR_ACT_S128",
+          "KLR_ACT_S129",
+          "KLR_ACT_S132",
+          "KLR_ACT_S130",
+          "KLR_ACT_S127"
+        ],
+        "retrieved_sections": [
+          "128",
+          "129",
+          "132",
+          "130",
+          "127"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": false,
+        "answer": {
+          "attempted": false
+        }
+      },
+      {
+        "id": "INH_KG",
+        "topic": "Inheritance and mutation",
+        "language": "Kanglish",
+        "question": "Nanna tande teerikondiddare. Avara krishi bhoomiya varasudarike hakku report maadi RTC yalli hege mutation aaguttade?",
+        "expected_sections": [
+          "128",
+          "129"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 1.111,
+          "output": "How can I obtain a Record of Rights (RTC) report for my late father's agricultural land and check for any mutations made in the inheritance process?",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "How can I obtain a Record of Rights (RTC) report for my late father's agricultural land and check for any mutations made in the inheritance process?",
+        "retrieved_ids": [
+          "KLR_ACT_S128",
+          "KLR_ACT_S129",
+          "KLR_ACT_S132",
+          "KLR_ACT_S134",
+          "KLR_ACT_S131"
+        ],
+        "retrieved_sections": [
+          "128",
+          "129",
+          "132",
+          "134",
+          "131"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 5.036,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "128",
+            "129",
+            "132",
+            "134",
+            "131"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "You can obtain a Record of Rights (RTC) report by applying to the prescribed officer. The prescribed officer will enter reports of acquisitions in the Register of Mutations. You can also get certified copies of entries in the Record of Rights or Register of Mutations from the prescribed officer.",
+            "simple_explanation": "To get the RTC report for your late father's agricultural land, you should apply to the prescribed officer in the village. They will have records of any mutations made due to inheritance. You can also request certified copies of these records from the same officer.",
+            "limitations": [
+              "The passages do not specify the exact process or documents required to apply for the RTC report.",
+              "The passages do not mention any fees or penalties associated with obtaining the RTC report.",
+              "The passages do not provide information on how to check for mutations specifically related to inheritance.",
+              "The passages do not specify the timeframe within which the RTC report can be obtained."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "OBJ_EN",
+        "topic": "Mutation objections",
+        "language": "English",
+        "question": "What happens when someone objects to a mutation entry or wants to appeal a mutation order?",
+        "expected_sections": [
+          "129",
+          "136"
+        ],
+        "normalization": {
+          "skipped": true,
+          "elapsed_s": 0.0
+        },
+        "retrieval_query": "What happens when someone objects to a mutation entry or wants to appeal a mutation order?",
+        "retrieved_ids": [
+          "KLR_ACT_S136",
+          "KLR_ACT_S132",
+          "KLR_ACT_S129",
+          "SAKALA_MUTATION_EXTRACT",
+          "KLR_ACT_S135"
+        ],
+        "retrieved_sections": [
+          "136",
+          "132",
+          "129",
+          "SAKALA_MUTATION_EXTRACT",
+          "135"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 5.507,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "136",
+            "132",
+            "129",
+            "135"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "A person affected by an order made under sub-section (4) or an entry certified under sub-section (6) of section 129 may appeal to a prescribed officer within 60 days from the date of communication of the order or knowledge of the entry. The Deputy Commissioner may also review records and pass orders after hearing the affected party. Objections to mutation entries are recorded in a Register of Disputed Cases and are enquired into and disposed of by a prescribed officer.",
+            "simple_explanation": "If someone objects to a mutation entry, the objection is recorded and investigated. If someone wants to appeal a mutation order, they can appeal to a prescribed officer within 60 days. The Deputy Commissioner can also review records and make decisions after hearing from the affected party.",
+            "limitations": [
+              "The passages do not specify the process for filing an objection or appeal.",
+              "The passages do not detail the grounds for objection or appeal.",
+              "The passages do not mention the consequences of not appealing within the 60-day period.",
+              "The passages do not provide information on what happens if the objection or appeal is successful or unsuccessful."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "OBJ_KN",
+        "topic": "Mutation objections",
+        "language": "Kannada",
+        "question": "ಭೂಮಿ ಮ್ಯೂಟೇಶನ್ ದಾಖಲೆಗೆ ಯಾರಾದರೂ ಆಕ್ಷೇಪಣೆ ಸಲ್ಲಿಸಿದರೆ ಏನಾಗುತ್ತದೆ ಮತ್ತು ಮ್ಯೂಟೇಶನ್ ಆದೇಶದ ವಿರುದ್ಧ ಮೇಲ್ಮನವಿ ಹೇಗೆ ಸಲ್ಲಿಸುವುದು?",
+        "expected_sections": [
+          "129",
+          "136"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 1.52,
+          "output": "What are the procedures and legal consequences when an objection is raised against a land mutation record under Karnataka land revenue law? How can an appeal be filed against a mutation order? What are the relevant sections of the law that govern this process?",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "What are the procedures and legal consequences when an objection is raised against a land mutation record under Karnataka land revenue law? How can an appeal be filed against a mutation order? What are the relevant sections of the law that govern this process?",
+        "retrieved_ids": [
+          "KLR_ACT_S135",
+          "KLR_ACT_S132",
+          "KLR_ACT_S136",
+          "KLR_ACT_S129",
+          "KLR_ACT_S130"
+        ],
+        "retrieved_sections": [
+          "135",
+          "132",
+          "136",
+          "129",
+          "130"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 6.991,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "135",
+            "132",
+            "136",
+            "129",
+            "130"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "If an objection is raised against a land mutation record, the prescribed officer must enter the particulars of the objection in a Register of Disputed Cases. The objections are then enquired into and disposed of by the prescribed officer. If a person is aggrieved by an entry in the record or register, they may institute a suit for a declaration of their right under Chapter VI of the Specific Relief Act, 1877. The entry in the record or register shall be amended in accordance with any such declaration. To appeal against a mutation order, a person affected by the order may appeal to the prescribed officer within sixty days from the date of communication of the order.",
+            "simple_explanation": "If someone objects to a land mutation record, the officer must record this objection and investigate it. If someone is harmed by an entry in the land records, they can file a lawsuit to prove their right. The records will be changed based on the court's decision. To appeal a mutation order, you must do so within sixty days to the prescribed officer.",
+            "limitations": [
+              "The passages do not specify the process for filing an objection or appeal.",
+              "The passages do not detail the grounds for objection or appeal.",
+              "The passages do not mention the consequences if the objection or appeal is successful or unsuccessful.",
+              "The passages do not provide information on the relevant sections of the law that govern this process."
+            ]
+          },
+          "checks": {
+            "language_ok": false,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "OBJ_KG",
+        "topic": "Mutation objections",
+        "language": "Kanglish",
+        "question": "Mutation entry ge yaaradaru objection hakidre enu aaguttade mattu mutation order mele appeal hege maaduvudu?",
+        "expected_sections": [
+          "129",
+          "136"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 1.914,
+          "output": "How can I file an objection to mutation entries in the Record of Rights, Tenancy and Crops (RTC) and appeal against the mutation order in Karnataka?",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "How can I file an objection to mutation entries in the Record of Rights, Tenancy and Crops (RTC) and appeal against the mutation order in Karnataka?",
+        "retrieved_ids": [
+          "KLR_ACT_S129",
+          "KLR_ACT_S132",
+          "KLR_ACT_S136",
+          "KLR_ACT_S135",
+          "KLR_ACT_S128"
+        ],
+        "retrieved_sections": [
+          "129",
+          "132",
+          "136",
+          "135",
+          "128"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 4.914,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "129",
+            "132",
+            "136",
+            "135",
+            "128"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "Objection to mutation entries can be made orally or in writing to the prescribed officer, who will then enter the details in the Register of Disputed Cases. Appeals against mutation orders can be made to a prescribed officer within sixty days from the date of communication of the order or knowledge of the certified entry.",
+            "simple_explanation": "If you want to object to a mutation entry in the Record of Rights, Tenancy and Crops (RTC), you can do so by informing the prescribed officer either orally or in writing. The officer will then record your objection in the Register of Disputed Cases. If you want to appeal against a mutation order, you can do so within sixty days from when you were informed about the order or the certified entry.",
+            "limitations": [
+              "The passages do not specify the process for filing an objection or appeal beyond the initial steps.",
+              "The passages do not provide details on what happens after the objection is recorded or the appeal is filed.",
+              "The passages do not mention any specific grounds for objection or appeal."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      }
+    ],
+    "@cf/qwen/qwen3.8-27b": [
+      {
+        "id": "RTC_EN",
+        "topic": "RTC information",
+        "language": "English",
+        "question": "What information is recorded in a Record of Rights (RTC)?",
+        "expected_sections": [
+          "127"
+        ],
+        "normalization": {
+          "skipped": true,
+          "elapsed_s": 0.0
+        },
+        "retrieval_query": "What information is recorded in a Record of Rights (RTC)?",
+        "retrieved_ids": [
+          "KLR_ACT_S130",
+          "KLR_ACT_S129",
+          "KLR_ACT_S132",
+          "KLR_ACT_S127",
+          "KLR_ACT_S133"
+        ],
+        "retrieved_sections": [
+          "130",
+          "129",
+          "132",
+          "127",
+          "133"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 6.106,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "130",
+            "129",
+            "132",
+            "127",
+            "133"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "A Record of Rights (RTC) includes the names of holders, occupants, owners, mortgagees, landlords, tenants, or assignees of rent/revenue; the nature and extent of their interests and any conditions or liabilities; the rent or revenue payable; and any other prescribed particulars.",
+            "simple_explanation": "According to the provided text from the Karnataka Land Revenue Act, 1964, the RTC is prepared for every village. It specifically records who has an interest in the land (such as owners, tenants, or mortgagees), what type of interest they hold and any conditions attached to it, and the financial details like rent or revenue. It also allows for other details to be included if prescribed by rules.",
+            "limitations": [
+              "The provided passages do not list specific examples of the 'other particulars' that may be prescribed.",
+              "The text does not specify the exact format or layout of the RTC document.",
+              "The source is extracted from the 1964 Act and its currentness has not been verified."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "RTC_KN",
+        "topic": "RTC information",
+        "language": "Kannada",
+        "question": "ಹಕ್ಕುಗಳ ದಾಖಲೆಯಲ್ಲಿ (RTC / ಪಹಣಿ) ಯಾವ ವಿವರಗಳನ್ನು ದಾಖಲಿಸಲಾಗುತ್ತದೆ?",
+        "expected_sections": [
+          "127"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 0.798,
+          "output": "What details are recorded in the Record of Rights (RTC / Pahani)?",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "What details are recorded in the Record of Rights (RTC / Pahani)?",
+        "retrieved_ids": [
+          "KLR_ACT_S127",
+          "KLR_ACT_S129",
+          "KLR_ACT_S130",
+          "KLR_ACT_S132",
+          "KLR_ACT_S133"
+        ],
+        "retrieved_sections": [
+          "127",
+          "129",
+          "130",
+          "132",
+          "133"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 13.084,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "127",
+            "129",
+            "130",
+            "132",
+            "133"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "RTC/ಪಹಣಿಯಲ್ಲಿ ಭೂಮಿಯ ಹೊಂದವರರು, ಆಕ್ರಮಣಕಾರರು, ಮಾಲೀಕರು, ಮಾರ್ಗದರ್ಶಕರು, ಲೆಂಡ್‌ಲಾರ್ಡ್‌ಗಳು ಅಥವಾ ಬಾಡಿಗೆದಾರರ ಹೆಸರುಗಳು, ಅವರ ಹಕ್ಕುಗಳ ಸ್ವಭಾವ ಮತ್ತು ವಿಸ್ತಾರ, ಷರತ್ತುಗಳು ಅಥವಾ ಕರ್ತವ್ಯಗಳು, ಮತ್ತು ಪಾವತಿಸಬೇಕಾದ ಬಾಡಿಗೆ ಅಥವಾ ಆದಾಯದ ವಿವರಗಳನ್ನು ದಾಖಲಿಸಲಾಗುತ್ತದೆ.",
+            "simple_explanation": "ಕರ್ನಾಟಕ ಲ್ಯಾಂಡ್ ರಿವೆನ್ಯೂ ಆಕ್ಟ್, 1964 ರ ಪ್ರಕಾರ, ಪ್ರತಿ ಗ್ರಾಮಕ್ಕೂ ಹಕ್ಕುಗಳ ದಾಖಲೆ (RTC) ತಯಾರಿಸಲಾಗುತ್ತದೆ. ಇದರಲ್ಲಿ ಭೂಮಿಯನ್ನು ಹೊಂದಿರುವವರ ಅಥವಾ ಬಳಸಿಕೊಳ್ಳುವವರ ಹೆಸರುಗಳು, ಅವರಿಗೆ ಇರುವ ಹಕ್ಕುಗಳ ಪ್ರಕಾರ ಮತ್ತು ವಿಸ್ತಾರ, ಅದಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ಷರತ್ತುಗಳು ಅಥವಾ ಕರ್ತವ್ಯಗಳು, ಮತ್ತು ಯಾರಿಂದಲೂ ಪಾವತಿಸಬೇಕಾದ ಅಥವಾ ಪಡೆಯಬೇಕಾದ ಬಾಡಿಗೆ/ಆದಾಯದ ಮಾಹಿತಿ ಇರುತ್ತದೆ. ಇದರ ಜೊತೆಗೆ ಸರ್ಕಾರ ನಿರ್ಧರಿಸಿದ ಇತರ ವಿವರಗಳನ್ನೂ ದಾಖಲಿಸಲಾಗುತ್ತದೆ.",
+            "limitations": [
+              "ಈ ಮಾಹಿತಿ ಕರ್ನಾಟಕ ಲ್ಯಾಂಡ್ ರಿವೆನ್ಯೂ ಆಕ್ಟ್, 1964 ರ ಉಲ್ಲೇಖಿತ ಪಾಠಗಳ ಆಧಾರದ ಮೇಲೆ ಮಾತ್ರ ನೀಡಲಾಗಿದೆ.",
+              "ಈ ಪಾಠಗಳು ಪ್ರಸ್ತುತ ಕಾನೂನು ಎಂದು ಪರಿಶೀಲಿಸಲ್ಪಟ್ಟಿಲ್ಲ.",
+              "RTC/ಪಹಣಿಯಲ್ಲಿ ದಾಖಲಿಸಲಾಗುವ ನಿರ್ದಿಷ್ಟ 'ಇತರ ವಿವರಗಳು' (other particulars) ಯಾವುವು ಎಂಬುದು ಈ ಪಾಠಗಳಲ್ಲಿ ಸ್ಪಷ್ಟವಾಗಿ ಉಲ್ಲೇಖಿಸಿಲ್ಲ; ಅದು ಸರ್ಕಾರದ ನಿಯಮಗಳ ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿದೆ."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 509,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "RTC_KG",
+        "topic": "RTC information",
+        "language": "Kanglish",
+        "question": "RTC athava pahaniyalli yava vivaragalu record aaguttave?",
+        "expected_sections": [
+          "127"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 1.23,
+          "output": "What details must be recorded in the Record of Rights (RTC) or Pahani under Karnataka land revenue laws?",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "What details must be recorded in the Record of Rights (RTC) or Pahani under Karnataka land revenue laws?",
+        "retrieved_ids": [
+          "KLR_ACT_S129",
+          "KLR_ACT_S132",
+          "KLR_ACT_S130",
+          "KLR_ACT_S127",
+          "KLR_ACT_S128"
+        ],
+        "retrieved_sections": [
+          "129",
+          "132",
+          "130",
+          "127",
+          "128"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 26.282,
+          "finish_reason": "length",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "129",
+            "132",
+            "130",
+            "127",
+            "128"
+          ],
+          "json_valid": false,
+          "parse_error": "JSONDecodeError",
+          "raw_preview": "{\n  \"direct_answer\": \"RTC (Record of Rights) athava Pahani (Patta Book) lo record aaguttave enna vivaragalu: (1) Land holder, occupant, owner, mortgagee, landlord, tenant, athava rent/revenue assignee naama; (2) Avvanna interest nature, extent, conditions, athava liabilities; (3) Payable enna rent a"
+        }
+      },
+      {
+        "id": "INH_EN",
+        "topic": "Inheritance and mutation",
+        "language": "English",
+        "question": "My father passed away. How is inheritance of his agricultural land reported and reflected in the RTC?",
+        "expected_sections": [
+          "128",
+          "129"
+        ],
+        "normalization": {
+          "skipped": true,
+          "elapsed_s": 0.0
+        },
+        "retrieval_query": "My father passed away. How is inheritance of his agricultural land reported and reflected in the RTC?",
+        "retrieved_ids": [
+          "KLR_ACT_S128",
+          "KLR_ACT_S136",
+          "KLR_ACT_S135",
+          "KLR_ACT_S130",
+          "KLR_ACT_S129"
+        ],
+        "retrieved_sections": [
+          "128",
+          "136",
+          "135",
+          "130",
+          "129"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 7.987,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "128",
+            "136",
+            "135",
+            "130",
+            "129"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "Inheritance of agricultural land is reported to the prescribed village officer within three months of acquisition. The officer records this in the Register of Mutations, certifies the entry, and then transfers it to the Record of Rights (RTC).",
+            "simple_explanation": "When your father passed away, you acquired the right to the land by inheritance. According to the provided text, you must report this acquisition to the prescribed officer of the village within three months. The officer will then enter this report into the Register of Mutations. After the entry is tested and certified, it is transferred to the Record of Rights (RTC). If the acquisition is based on a registered document, you are exempt from the obligation to report it to the officer.",
+            "limitations": [
+              "The provided text does not specify the exact name of the 'prescribed officer' or the specific administrative office to visit.",
+              "The text does not detail the specific documents required to prove inheritance (e.g., death certificate, legal heir certificate) beyond mentioning that a registered document exempts the reporter from the reporting obligation.",
+              "The text does not provide current fee structures or specific penalties for late reporting beyond the general mention of penalties in the 1964 Act text.",
+              "The source is extracted from the Karnataka Land Revenue Act, 1964, and its currentness has not been verified."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "INH_KN",
+        "topic": "Inheritance and mutation",
+        "language": "Kannada",
+        "question": "ನನ್ನ ತಂದೆ ನಿಧನರಾಗಿದ್ದಾರೆ. ಅವರ ಕೃಷಿ ಭೂಮಿಯ ವಾರಸುದಾರಿಕೆ ಹಕ್ಕನ್ನು ಹೇಗೆ ವರದಿ ಮಾಡಬೇಕು ಮತ್ತು RTC ಯಲ್ಲಿ ಹೇಗೆ ನಮೂದಿಸಲಾಗುತ್ತದೆ?",
+        "expected_sections": [
+          "128",
+          "129"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 0.98,
+          "output": "Procedure for reporting inheritance rights and mutation in the Record of Rights (RTC) for agricultural land following the death of the father",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "Procedure for reporting inheritance rights and mutation in the Record of Rights (RTC) for agricultural land following the death of the father",
+        "retrieved_ids": [
+          "KLR_ACT_S127",
+          "KLR_ACT_S129",
+          "KLR_ACT_S132",
+          "KLR_ACT_S128",
+          "KLR_ACT_S131"
+        ],
+        "retrieved_sections": [
+          "127",
+          "129",
+          "132",
+          "128",
+          "131"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": false,
+          "elapsed_s": 35.009,
+          "finish_reason": null,
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "127",
+            "129",
+            "132",
+            "128",
+            "131"
+          ],
+          "json_valid": false,
+          "error": "Request timed out"
+        }
+      },
+      {
+        "id": "INH_KG",
+        "topic": "Inheritance and mutation",
+        "language": "Kanglish",
+        "question": "Nanna tande teerikondiddare. Avara krishi bhoomiya varasudarike hakku report maadi RTC yalli hege mutation aaguttade?",
+        "expected_sections": [
+          "128",
+          "129"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 10.62,
+          "output": "Procedure for mutation in the Record of Rights (RTC) for agricultural land in Karnataka upon inheritance, including the requirement of a legal heir certificate or succession certificate.",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "Procedure for mutation in the Record of Rights (RTC) for agricultural land in Karnataka upon inheritance, including the requirement of a legal heir certificate or succession certificate.",
+        "retrieved_ids": [
+          "KLR_ACT_S132",
+          "KLR_ACT_S129",
+          "KLR_ACT_S128",
+          "KLR_ACT_S131",
+          "SAKALA_ROR_CERT"
+        ],
+        "retrieved_sections": [
+          "132",
+          "129",
+          "128",
+          "131",
+          "SAKALA_ROR_CERT"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 18.843,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "132",
+            "129",
+            "128",
+            "131"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "Ha, RTC yalli mutation aaguttade. Nanna tande teerikondiddare, avara krishi bhoomiya varasudarike (heir) right aaguttade. Avaru 3 months aagide village prescribed officer kante report maadali.",
+            "simple_explanation": "Karnataka Land Revenue Act, 1964 yalli Section 128 anushasari, inheritance (varasudari) aagide land right aaguttavaru 3 months aagide report maadali. A report aagide, Section 129 anushasari, prescribed officer Register of Mutations yalli entry maadali. A entry certified aagide, RTC (Record of Rights) yalli transfer aaguttade. Source yalli legal heir certificate ya succession certificate requirement mention aagaledu.",
+            "limitations": [
+              "Source passages yalli legal heir certificate ya succession certificate requirement mention aagaledu.",
+              "Source passages yalli specific administrative procedures, fees, ya deadlines (3 months report deadline except) detail aagaledu.",
+              "Source text current law aagide verification aagaledu."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "OBJ_EN",
+        "topic": "Mutation objections",
+        "language": "English",
+        "question": "What happens when someone objects to a mutation entry or wants to appeal a mutation order?",
+        "expected_sections": [
+          "129",
+          "136"
+        ],
+        "normalization": {
+          "skipped": true,
+          "elapsed_s": 0.0
+        },
+        "retrieval_query": "What happens when someone objects to a mutation entry or wants to appeal a mutation order?",
+        "retrieved_ids": [
+          "KLR_ACT_S136",
+          "KLR_ACT_S132",
+          "KLR_ACT_S129",
+          "SAKALA_MUTATION_EXTRACT",
+          "KLR_ACT_S135"
+        ],
+        "retrieved_sections": [
+          "136",
+          "132",
+          "129",
+          "SAKALA_MUTATION_EXTRACT",
+          "135"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 9.817,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "136",
+            "132",
+            "129",
+            "135"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "If you object to a mutation entry, the officer must record it in a Register of Disputed Cases and hold an enquiry. If you want to appeal an order or certified entry, you can file an appeal within 60 days to the officer prescribed by the State Government, and their decision is final.",
+            "simple_explanation": "When a mutation entry is made, the officer posts a copy and informs interested people. If anyone objects (orally or in writing), the officer writes the details in a 'Register of Disputed Cases.' The officer then investigates and decides the objection, recording the final order in the Register of Mutations. If you are affected by a specific order or a certified entry, you have 60 days from the date you were told about it (or when you found out) to appeal. You appeal to the officer designated by the State Government for this purpose. The decision made by this appellate officer is final. Additionally, the Deputy Commissioner can review records on their own or if a party asks, but they must hear the affected party before making any order.",
+            "limitations": [
+              "The specific officer to whom you must appeal is not named in the text; it is stated to be 'such officer as may be prescribed by the State Government.'",
+              "The text does not specify the exact procedure or format for filing the appeal, only the time limit and the finality of the decision.",
+              "The source passages are extracted from the Karnataka Land Revenue Act, 1964, and a 2023 compendium, but their current legal status is not verified."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "OBJ_KN",
+        "topic": "Mutation objections",
+        "language": "Kannada",
+        "question": "ಭೂಮಿ ಮ್ಯೂಟೇಶನ್ ದಾಖಲೆಗೆ ಯಾರಾದರೂ ಆಕ್ಷೇಪಣೆ ಸಲ್ಲಿಸಿದರೆ ಏನಾಗುತ್ತದೆ ಮತ್ತು ಮ್ಯೂಟೇಶನ್ ಆದೇಶದ ವಿರುದ್ಧ ಮೇಲ್ಮನವಿ ಹೇಗೆ ಸಲ್ಲಿಸುವುದು?",
+        "expected_sections": [
+          "129",
+          "136"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 5.105,
+          "output": "What are the legal consequences if an objection is filed against a land mutation record, and what is the procedure for filing an appeal against a mutation order?",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "What are the legal consequences if an objection is filed against a land mutation record, and what is the procedure for filing an appeal against a mutation order?",
+        "retrieved_ids": [
+          "KLR_ACT_S132",
+          "KLR_ACT_S135",
+          "KLR_ACT_S129",
+          "KLR_ACT_S136",
+          "KLR_ACT_S130"
+        ],
+        "retrieved_sections": [
+          "132",
+          "135",
+          "129",
+          "136",
+          "130"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 18.376,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "132",
+            "135",
+            "129",
+            "136",
+            "130"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "ಮ್ಯೂಟೇಶನ್ ದಾಖಲೆಗೆ ಆಕ್ಷೇಪಣೆ ಸಲ್ಲಿಸಿದರೆ, ಅದನ್ನು 'ವಿವಾದಿತ ಕೇಸ್‌ಗಳ ನೋಂದಣಿ' (Register of Disputed Cases) ನಲ್ಲಿ ದಾಖಲಿಸಲಾಗುತ್ತದೆ ಮತ್ತು ಅಧಿಕಾರಿ ತನಿಖೆ ನಡೆಸಿ ಆದೇಶ ಕೊಡುತ್ತಾರೆ. ಮ್ಯೂಟೇಶನ್ ಆದೇಶದ ವಿರುದ್ಧ ಮೇಲ್ಮನವಿ ಸಲ್ಲಿಸಲು, ಆದೇಶ ತಿಳಿಸಿದ ದಿನಾಂಕದಿಂದ ಅಥವಾ ದಾಖಲೆ ಬಗ್ಗೆ ತಿಳಿದುಕೊಂಡ ದಿನಾಂಕದಿಂದ 60 ದಿನಗಳೊಳಗೆ ಸರ್ಕಾರ ನಿರ್ದೇಶಿಸಿದ ಅಧಿಕಾರಿಯ ಮುಂದೆ ಮೇಲ್ಮನವಿ ಸಲ್ಲಿಸಬೇಕು.",
+            "simple_explanation": "ಕರ್ನಾಟಕ ಭೂಮಿ ಆದಾಯ ಕಾಯ್ದೆ 1964 ಪ್ರಕಾರ, ಯಾರಾದರೂ ಮ್ಯೂಟೇಶನ್ ದಾಖಲೆಗೆ ಆಕ್ಷೇಪಣೆ ಮಾಡಿದರೆ, ಅದನ್ನು ವಿವಾದಿತ ಕೇಸ್‌ಗಳ ನೋಂದಣಿಯಲ್ಲಿ ದಾಖಲಿಸಲಾಗುತ್ತದೆ. ನಂತರ ಅಧಿಕಾರಿ ತನಿಖೆ ನಡೆಸಿ ಆದೇಶ ಕೊಡುತ್ತಾರೆ. ಈ ಆದೇಶದ ವಿರುದ್ಧ ಮೇಲ್ಮನವಿ ಸಲ್ಲಿಸಲು 60 ದಿನಗಳ ಕಾಲಾವಧಿ ಇದೆ. ಈ ಮೇಲ್ಮನವಿಯನ್ನು ಸರ್ಕಾರ ನಿರ್ದೇಶಿಸಿದ ಅಧಿಕಾರಿಯ ಮುಂದೆ ಸಲ್ಲಿಸಬೇಕು ಮತ್ತು ಆ ಅಧಿಕಾರಿಯ ನಿರ್ಧಾರ ಅಂತಿಮವಾಗಿರುತ್ತದೆ.",
+            "limitations": [
+              "ಈ ಮಾಹಿತಿ ಕರ್ನಾಟಕ ಭೂಮಿ ಆದಾಯ ಕಾಯ್ದೆ 1964 ರ ನಿರ್ದಿಷ್ಟ ಪಾಠ್ಯಗಳ ಆಧಾರದ ಮೇಲೆ ಮಾತ್ರವಿದೆ.",
+              "ಈ ಕಾಯ್ದೆಯ ಪ್ರಸ್ತುತ ಸ್ಥಿತಿ ಅಥವಾ ಇತ್ತೀಚಿನ ತಿದ್ದುಪಡಿಗಳನ್ನು ಪರಿಶೀಲಿಸಲಾಗಿಲ್ಲ.",
+              "ಮೇಲ್ಮನವಿ ಸಲ್ಲಿಸುವ ನಿರ್ದಿಷ್ಟ ಅಧಿಕಾರಿಯ ಹೆಸರು ಅಥವಾ ಕಚೇರಿಯ ವಿವರಗಳನ್ನು ಈ ಪಾಠ್ಯಗಳಲ್ಲಿ ನೀಡಿಲ್ಲ, ಸರ್ಕಾರದ ನಿರ್ದೇಶನಗಳನ್ನು ಪರಿಶೀಲಿಸಬೇಕು."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 544,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "OBJ_KG",
+        "topic": "Mutation objections",
+        "language": "Kanglish",
+        "question": "Mutation entry ge yaaradaru objection hakidre enu aaguttade mattu mutation order mele appeal hege maaduvudu?",
+        "expected_sections": [
+          "129",
+          "136"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 1.197,
+          "output": "Procedure for filing an objection against a mutation entry and the process for filing an appeal against a mutation order under Karnataka land revenue laws.",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "Procedure for filing an objection against a mutation entry and the process for filing an appeal against a mutation order under Karnataka land revenue laws.",
+        "retrieved_ids": [
+          "KLR_ACT_S132",
+          "KLR_ACT_S135",
+          "KLR_ACT_S136",
+          "KLR_ACT_S129",
+          "KLR_ACT_S131"
+        ],
+        "retrieved_sections": [
+          "132",
+          "135",
+          "136",
+          "129",
+          "131"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 8.511,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "132",
+            "135",
+            "136",
+            "129",
+            "131"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "Mutation entry karo objection maduvu, mutation order karo appeal maduvu.",
+            "simple_explanation": "Karnataka Land Revenue Act, 1964 ane source passages anuguru, mutation entry karo objection maduvu. Prescribed officer Register of Mutations lo entry maduttappa, chavadi lo copy post aaguttade mattu interested persons karo written intimation aaguttade. Any person oral or written form lo objection maduvu. Prescribed officer objection details Register of Disputed Cases lo record aaguttade. Objections enquiry aaguttade mattu order Register of Mutations lo record aaguttade. Mutation order karo appeal maduvu. Section 136 anuguru, Section 129 sub-section (4) order or sub-section (6) certified entry karo affected person 60 days lo appeal maduvu. Appeal State Government prescribe aagide officer karo maduvu. His decision final aaguttade.",
+            "limitations": [
+              "Source passages current law aagide naa verify aagide.",
+              "Objection maduvu time limit source lo mention aagide naa.",
+              "Appeal maduvu specific officer name source lo mention aagide naa.",
+              "Objection or appeal maduvu fees, format, office details source lo mention aagide naa."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      }
+    ],
+    "@cf/google/gemma-4-26b-a4b-it": [
+      {
+        "id": "RTC_EN",
+        "topic": "RTC information",
+        "language": "English",
+        "question": "What information is recorded in a Record of Rights (RTC)?",
+        "expected_sections": [
+          "127"
+        ],
+        "normalization": {
+          "skipped": true,
+          "elapsed_s": 0.0
+        },
+        "retrieval_query": "What information is recorded in a Record of Rights (RTC)?",
+        "retrieved_ids": [
+          "KLR_ACT_S130",
+          "KLR_ACT_S129",
+          "KLR_ACT_S132",
+          "KLR_ACT_S127",
+          "KLR_ACT_S133"
+        ],
+        "retrieved_sections": [
+          "130",
+          "129",
+          "132",
+          "127",
+          "133"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 5.696,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "130",
+            "129",
+            "132",
+            "127",
+            "133"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "A Record of Rights (RTC) includes the names of holders, occupants, owners, mortgagees, landlords, tenants, or assignees of rent/revenue; the nature, extent, and conditions or liabilities of their respective interests; the rent or revenue payable by or to these persons; and any other prescribed particulars.",
+            "simple_explanation": "According to the Karnataka Land Revenue Act, 1964, a Record of Rights for every village must contain specific details about the land and the people connected to it. This includes identifying who the owners, tenants, or mortgagees are, what kind of interest they have in the land (and any associated liabilities), and any rent or revenue that needs to be paid or received by them.",
+            "limitations": [
+              "The provided text does not list the specific 'other particulars' that may be prescribed by law.",
+              "The text does not specify which 'prescribed officer' is responsible for maintaining the records in specific areas."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "RTC_KN",
+        "topic": "RTC information",
+        "language": "Kannada",
+        "question": "ಹಕ್ಕುಗಳ ದಾಖಲೆಯಲ್ಲಿ (RTC / ಪಹಣಿ) ಯಾವ ವಿವರಗಳನ್ನು ದಾಖಲಿಸಲಾಗುತ್ತದೆ?",
+        "expected_sections": [
+          "127"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": false,
+          "elapsed_s": 35.007,
+          "output": "",
+          "finish_reason": null,
+          "reasoning_len": 0,
+          "error": "Request timed out"
+        },
+        "retrieval_query": "ಹಕ್ಕುಗಳ ದಾಖಲೆಯಲ್ಲಿ (RTC / ಪಹಣಿ) ಯಾವ ವಿವರಗಳನ್ನು ದಾಖಲಿಸಲಾಗುತ್ತದೆ?",
+        "retrieved_ids": [],
+        "retrieved_sections": [],
+        "expected_hit": false,
+        "all_expected_hit": false,
+        "evidence_sufficient": false,
+        "answer": {
+          "attempted": false
+        }
+      },
+      {
+        "id": "RTC_KG",
+        "topic": "RTC information",
+        "language": "Kanglish",
+        "question": "RTC athava pahaniyalli yava vivaragalu record aaguttave?",
+        "expected_sections": [
+          "127"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 7.92,
+          "output": "What details/information are recorded in the Record of Rights, Tenancy and Crops (RTC) or Pahani?",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "What details/information are recorded in the Record of Rights, Tenancy and Crops (RTC) or Pahani?",
+        "retrieved_ids": [
+          "KLR_ACT_S129",
+          "KLR_ACT_S130",
+          "KLR_ACT_S127",
+          "KLR_ACT_S132",
+          "KLR_ACT_S133"
+        ],
+        "retrieved_sections": [
+          "129",
+          "130",
+          "127",
+          "132",
+          "133"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 8.461,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "129",
+            "130",
+            "127",
+            "132",
+            "133"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "Record of Rights (RTC) nalli land holders, occupants, owners, mortgagees, landlords, tenants athava rent/revenue assignees hesaru, avara interest na prakara mattu parimanavannu, avara mele iro conditions athava liabilities, mattu avaru kattabekada rent athava revenue vivaragalu record aaguttave.",
+            "simple_explanation": "Record of Rights (RTC) nalli e kelagina vivaragalu irutthe: \n1. Land holders, owners, mortgagees, landlords, tenants athava rent/revenue assignees hesaru.\n2. Avara interest (hakkugalu) na prakara mattu parimanavannu, mattu avara mele iro conditions athava liabilities.\n3. Avaru kattabekada rent athava revenue.\n4. Innu mattu kelavu prescribed vivaragalu.\n\nAdhe thara, Patta Book nalli land revenue mattu State Government dues kattida mahiti, mattu land cultivation mattu crops sown (baaguva aayike) na vivaragalu irutthe.",
+            "limitations": [
+              "The provided text does not explicitly list every single detail found in a 'Pahani', though it mentions information regarding cultivation and crops in the context of a Patta Book which contains a copy of the record of rights.",
+              "The specific details for 'Pahani' as a standalone term are not fully detailed beyond its relation to village records and the Patta Book."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "INH_EN",
+        "topic": "Inheritance and mutation",
+        "language": "English",
+        "question": "My father passed away. How is inheritance of his agricultural land reported and reflected in the RTC?",
+        "expected_sections": [
+          "128",
+          "129"
+        ],
+        "normalization": {
+          "skipped": true,
+          "elapsed_s": 0.0
+        },
+        "retrieval_query": "My father passed away. How is inheritance of his agricultural land reported and reflected in the RTC?",
+        "retrieved_ids": [
+          "KLR_ACT_S128",
+          "KLR_ACT_S136",
+          "KLR_ACT_S135",
+          "KLR_ACT_S130",
+          "KLR_ACT_S129"
+        ],
+        "retrieved_sections": [
+          "128",
+          "136",
+          "135",
+          "130",
+          "129"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 10.094,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "128",
+            "136",
+            "135",
+            "130",
+            "129"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "To report the inheritance of agricultural land, a person acquiring rights through succession or inheritance must report the acquisition orally or in writing to the prescribed village officer within three months of the acquisition. If the person acquiring the right is a minor or disqualified, their guardian or the person in charge of their property must make the report. Once reported, the prescribed officer enters the details into the Register of Mutations. After the entry in the Register of Mutations is tested and certified as correct, it is then transferred to the Record of Rights.",
+            "simple_explanation": "When you inherit land, you need to tell the village officer (prescribed officer) about it, either by speaking to them or in writing, within three months. If the person inheriting is a minor, a guardian does this instead. The officer first records this change in a book called the 'Register of Mutations.' Once that entry is checked and officially certified, the information is then moved into the 'Record of Rights' (which is what you are looking for in the RTC).",
+            "limitations": [
+              "The provided text does not explicitly use the term 'RTC', though it discusses the 'Record of Rights'.",
+              "The text does not specify the exact identity of the 'prescribed officer' or the 'prescribed manner' for transferring entries.",
+              "The text does not detail the specific documents required for reporting inheritance, only that reports for partition require a sketch by a licensed surveyor.",
+              "The text does not explain the specific process for how the 'Record of Rights' is physically updated or reflected visually."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "INH_KN",
+        "topic": "Inheritance and mutation",
+        "language": "Kannada",
+        "question": "ನನ್ನ ತಂದೆ ನಿಧನರಾಗಿದ್ದಾರೆ. ಅವರ ಕೃಷಿ ಭೂಮಿಯ ವಾರಸುದಾರಿಕೆ ಹಕ್ಕನ್ನು ಹೇಗೆ ವರದಿ ಮಾಡಬೇಕು ಮತ್ತು RTC ಯಲ್ಲಿ ಹೇಗೆ ನಮೂದಿಸಲಾಗುತ್ತದೆ?",
+        "expected_sections": [
+          "128",
+          "129"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 1.594,
+          "output": "Procedure for reporting inheritance rights of agricultural land after father's death and updating the Record of Rights (RTC) through mutation.",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "Procedure for reporting inheritance rights of agricultural land after father's death and updating the Record of Rights (RTC) through mutation.",
+        "retrieved_ids": [
+          "KLR_ACT_S129",
+          "KLR_ACT_S132",
+          "KLR_ACT_S128",
+          "KLR_ACT_S127",
+          "KLR_ACT_S134"
+        ],
+        "retrieved_sections": [
+          "129",
+          "132",
+          "128",
+          "127",
+          "134"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 11.679,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "129",
+            "132",
+            "128",
+            "127",
+            "134"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "ಯಾವುದೇ ವ್ಯಕ್ತಿಯು ವಾರಸುದಾರಿಕೆ (succession) ಅಥವಾ ಉತ್ತರಾಧಿಕಾರ (inheritance) ಮೂಲಕ ಭೂಮಿಯ ಹಕ್ಕನ್ನು ಪಡೆದಾಗ, ಆ ಹಕ್ಕಿನ ಬಗ್ಗೆ ಗ್ರಾಮದ ನಿಗದಿತ ಅಧಿಕಾರಿಗೆ (prescribed officer) ಮೂರು ತಿಂಗಳ ಒಳಗಾಗಿ ಮೌಖಿಕವಾಗಿ ಅಥವಾ ಲಿಖಿತವಾಗಿ ವರದಿ ಮಾಡಬೇಕು. ಈ ವರದಿಯನ್ನು ಸ್ವೀಕರಿಸಿದ ನಂತರ, ಅಧಿಕಾರಿಯು ಅದನ್ನು 'Register of Mutations' ನಲ್ಲಿ ದಾಖಲಿಸುತ್ತಾರೆ ಮತ್ತು ನಂತರ ಅದನ್ನು ದೃಢೀಕರಿಸಿದ ಮೇಲೆ 'Record of Rights' (RTC) ಗೆ ವರ್ಗಾಯಿಸಲಾಗುತ್ತದೆ.",
+            "simple_explanation": "ನಿಮ್ಮ ತಂದೆಯ ನಿಧನದ ನಂತರ ನೀವು ಕೃಷಿ ಭೂಮಿಯ ವಾರಸುದಾರರಾಗಿದ್ದರೆ, ನೀವು ಈ ಹಕ್ಕನ್ನು ಪಡೆದ ಮೂರು ತಿಂಗಳ ಒಳಗಾಗಿ ಗ್ರಾಮದ ನಿಗದಿತ ಅಧಿಕಾರಿಗೆ ತಿಳಿಸಬೇಕು. ನೀವು ವರದಿ ಮಾಡಿದ ನಂತರ, ಅಧಿಕಾರಿಗಳು ಆ ಮಾಹಿತಿಯನ್ನು 'Register of Mutations' ಎಂಬ ನೋಂದಣಿ ಪುಸ್ತಕದಲ್ಲಿ ದಾಖಲಿಸುತ್ತಾರೆ. ಈ ದಾಖಲೆಯನ್ನು ಸರಿಯೆಂದು ಪರಿಶೀಲಿಸಿ ದೃಢೀಕರಿಸಿದ ನಂತರವೇ ಅದನ್ನು 'Record of Rights' (RTC) ಗೆ ವರ್ಗಾಯಿಸಲಾಗುತ್ತದೆ. ಒಂದು ವೇಳೆ ನೀವು ವರದಿ ಮಾಡಲು ವಿಳಂಬ ಮಾಡಿದರೆ, ನಿಗದಿತ ದಂಡವನ್ನು ಪಾವತಿಸಬೇಕಾಗಬಹುದು.",
+            "limitations": [
+              "ವರದಿ ಮಾಡುವ ಅವಧಿಯ ನಂತರದ ದಂಡದ ಮೊತ್ತ ಅಥವಾ ನಿರ್ದಿಷ್ಟ ಅಧಿಕಾರಿಯ ಹೆಸರುಗಳ ಬಗ್ಗೆ ಮಾಹಿತಿ ಇಲ್ಲ.",
+              "ವರದಿ ಮಾಡಲು ಬಳಸಬೇಕಾದ ನಿರ್ದಿಷ್ಟ ಫಾರ್ಮ್ ಅಥವಾ ದಾಖಲೆಗಳ ಪಟ್ಟಿಯನ್ನು ನೀಡಿಲ್ಲ.",
+              "RTC ಯಲ್ಲಿ ನಮೂದಿಸಲು ಬೇಕಾದ ಇತರ ಪ್ರತ್ಯೇಕ ದಾಖಲೆಗಳ ವಿವರ ಇಲ್ಲ."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 565,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "INH_KG",
+        "topic": "Inheritance and mutation",
+        "language": "Kanglish",
+        "question": "Nanna tande teerikondiddare. Avara krishi bhoomiya varasudarike hakku report maadi RTC yalli hege mutation aaguttade?",
+        "expected_sections": [
+          "128",
+          "129"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 1.235,
+          "output": "Procedure for mutation of agricultural land in RTC based on inheritance rights of a deceased father.",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "Procedure for mutation of agricultural land in RTC based on inheritance rights of a deceased father.",
+        "retrieved_ids": [
+          "KLR_ACT_S129",
+          "KLR_ACT_S132",
+          "KLR_ACT_S128",
+          "KLR_ACT_S130",
+          "KLR_ACT_S131"
+        ],
+        "retrieved_sections": [
+          "129",
+          "132",
+          "128",
+          "130",
+          "131"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 10.509,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "129",
+            "132",
+            "128",
+            "130",
+            "131"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "Nanna tande teerikondiddare, avarara varasudarike (inheritance) moolaka siguva hakkiyannu nimage report maadi, Register of Mutations nalli entry maadi, nantara adannu Record of Rights (RTC) ge transfer maadi mutation aaguttade.",
+            "simple_explanation": "Nimage varasudarike moolaka bhoomiya hakki sikkidare, adannu oraligagi athava bari-yagi (in writing) village nalliruva prescribed officer ge report maadabeku. Ee report maadi 3 tingalugala olage officer adannu 'Register of Mutations' nalli enter maaduttare. Aa entry nalli yaavudaru objection bandare, officer adannu 'Register of Disputed Cases' nalli hakki enquiry maadi nirnaya tegedukolluttare. Objections illade entry correct iddare, adannu officer certify maaduttare. Ee entry certify aadame, adannu 'Record of Rights' (RTC) ge transfer maadi mutation poorthi aaguttade.",
+            "limitations": [
+              "Report maaduva kaala: Hakki sikkida dina moolaka 3 tingalugala olage report maadabeku. 3 tingalugala nantara 1 varshada olage report maadidare penalty kattabeku. 1 varshada nantara report maadidare innu hechhu penalty kattabeku.",
+              "Minor hakki: Hakki sikkiruva vyakti minor iddare, avarara guardian athava property nanna kaipadiruva vyakti report maadabeku.",
+              "Partition (Vibhaaga) case: Obba vyakti partition moolaka hakki sikkidare, licensed surveyor prepared maadiro sketch annu report jothe nalkabeku."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "OBJ_EN",
+        "topic": "Mutation objections",
+        "language": "English",
+        "question": "What happens when someone objects to a mutation entry or wants to appeal a mutation order?",
+        "expected_sections": [
+          "129",
+          "136"
+        ],
+        "normalization": {
+          "skipped": true,
+          "elapsed_s": 0.0
+        },
+        "retrieval_query": "What happens when someone objects to a mutation entry or wants to appeal a mutation order?",
+        "retrieved_ids": [
+          "KLR_ACT_S136",
+          "KLR_ACT_S132",
+          "KLR_ACT_S129",
+          "SAKALA_MUTATION_EXTRACT",
+          "KLR_ACT_S135"
+        ],
+        "retrieved_sections": [
+          "136",
+          "132",
+          "129",
+          "SAKALA_MUTATION_EXTRACT",
+          "135"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 6.385,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "136",
+            "132",
+            "129",
+            "135"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "If someone objects to a mutation entry, the prescribed officer must record the details of the oral or written objection in a Register of Disputed Cases and conduct an enquiry to dispose of it. If a person is affected by a mutation order or a certified entry, they may appeal to an officer prescribed by the State Government within sixty days of the order's communication or knowledge of the entry.",
+            "simple_explanation": "When a mutation entry is made, the officer must inform interested persons. If anyone objects (either verbally or in writing), the officer puts those details into a 'Register of Disputed Cases' and investigates the matter. Once the officer makes a decision, that decision is recorded in the Register of Mutations. If you are unhappy with a specific order or a certified entry, you have 60 days to file an appeal with the officer designated by the State Government.",
+            "limitations": [
+              "The provided text does not specify which specific officer is 'prescribed by the State Government' for appeals, though a separate service document lists the Deputy Commissioner as an appellate authority for Mutation Extracts.",
+              "The text does not detail the specific procedure for conducting the enquiry into objections.",
+              "The text does not define the specific 'manner' in which objections are disposed of, only that it must be as prescribed."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "OBJ_KN",
+        "topic": "Mutation objections",
+        "language": "Kannada",
+        "question": "ಭೂಮಿ ಮ್ಯೂಟೇಶನ್ ದಾಖಲೆಗೆ ಯಾರಾದರೂ ಆಕ್ಷೇಪಣೆ ಸಲ್ಲಿಸಿದರೆ ಏನಾಗುತ್ತದೆ ಮತ್ತು ಮ್ಯೂಟೇಶನ್ ಆದೇಶದ ವಿರುದ್ಧ ಮೇಲ್ಮನವಿ ಹೇಗೆ ಸಲ್ಲಿಸುವುದು?",
+        "expected_sections": [
+          "129",
+          "136"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 1.284,
+          "output": "Procedure for filing objections to land mutation and the process for filing an appeal against a mutation order under Karnataka land revenue laws.",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "Procedure for filing objections to land mutation and the process for filing an appeal against a mutation order under Karnataka land revenue laws.",
+        "retrieved_ids": [
+          "KLR_ACT_S132",
+          "KLR_ACT_S136",
+          "KLR_ACT_S129",
+          "KLR_ACT_S135",
+          "KLR_ACT_S131"
+        ],
+        "retrieved_sections": [
+          "132",
+          "136",
+          "129",
+          "135",
+          "131"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 7.866,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "132",
+            "136",
+            "129",
+            "135",
+            "131"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "ಮ್ಯೂಟೇಶನ್ ದಾಖಲೆಗೆ ಆಕ್ಷೇಪಣೆ ಸಲ್ಲಿಸಿದರೆ, ಅದನ್ನು 'Register of Disputed Cases' ನಲ್ಲಿ ದಾಖಲಿಸಲಾಗುತ್ತದೆ ಮತ್ತು ಸಂಬಂಧಪಟ್ಟ ಅಧಿಕಾರಿಯು ವಿಚಾರಣೆ ನಡೆಸಿ ಅದನ್ನು ಇತ್ಯರ್ಥಪಡಿಸಬೇಕಾಗುತ್ತದೆ. ಮ್ಯೂಟೇಶನ್ ಆದೇಶದ ವಿರುದ್ಧ ಅಸಮಾಧಾನಗೊಂಡಿರುವ ವ್ಯಕ್ತಿಯು ಆದೇಶದ ಬಗ್ಗೆ ಮಾಹಿತಿ ಸಿಕ್ಕ ಅಥವಾ ಆದೇಶದ ಸಂವಹನವಾದ ದಿನಾಂಕದಿಂದ 60 ದಿನಗಳ ಒಳಗಾಗಿ ರಾಜ್ಯ ಸರ್ಕಾರ ನಿಗದಿಪಡಿಸಿದ ಅಧಿಕಾರಿಗೆ ಮೇಲ್ಮನವಿ ಸಲ್ಲಿಸಬಹುದು.",
+            "simple_explanation": "ನೀವು ಮ್ಯೂಟೇಶನ್ ದಾಖಲೆಗೆ ಮೌಖಿಕವಾಗಿ ಅಥವಾ ಲಿಖಿತವಾಗಿ ಆಕ್ಷೇಪಣೆ ಸಲ್ಲಿಸಿದರೆ, ಅಧಿಕಾರಿಗಳು ಆ ವಿವರಗಳನ್ನು 'Register of Disputed Cases' ಎಂಬ ನೋಂದಣಿಯಲ್ಲಿ ದಾಖಲಿಸುತ್ತಾರೆ. ನಂತರ ಅವರು ಈ ಆಕ್ಷೇಪಣೆಗಳ ಬಗ್ಗೆ ವಿಚಾರಣೆ ನಡೆಸಿ ತೀರ್ಮಾನ ತೆಗೆದುಕೊಳ್ಳುತ್ತಾರೆ. ಒಂದು ವೇಳೆ ಮ್ಯೂಟೇಶನ್ ಆದೇಶದಿಂದ ನಿಮಗೆ ತೊಂದರೆಯಾಗಿದ್ದರೆ, ಆ ಆದೇಶದ ಬಗ್ಗೆ ನಿಮಗೆ ತಿಳಿದ ದಿನಾಂಕದಿಂದ ಅಥವಾ ಆದೇಶ ತಲುಪಿದ ದಿನಾಂಕದಿಂದ 60 ದಿನಗಳ ಒಳಗಾಗಿ ನೀವು ಮೇಲ್ಮನವಿ (Appeal) ಸಲ್ಲಿಸಲು ಅವಕಾಶವಿದೆ. ಈ ಮೇಲ್ಮನವಿಯನ್ನು ಸರ್ಕಾರ ಸೂಚಿಸಿದ ಅಧಿಕಾರಿಗೆ ಸಲ್ಲಿಸಬೇಕು ಮತ್ತು ಅವರ ನಿರ್ಧಾರವೇ ಅಂತಿಮವಾಗಿರುತ್ತದೆ.",
+            "limitations": [
+              "The provided text does not specify the exact name of the officer to whom the appeal must be filed, only stating it is 'as may be prescribed by the State Government'.",
+              "The text does not detail the specific procedure or manner in which the enquiry for objections is conducted, other than stating it will be 'as may be prescribed'.",
+              "The text does not mention the specific fees or administrative steps required to file an objection or appeal."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 665,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      },
+      {
+        "id": "OBJ_KG",
+        "topic": "Mutation objections",
+        "language": "Kanglish",
+        "question": "Mutation entry ge yaaradaru objection hakidre enu aaguttade mattu mutation order mele appeal hege maaduvudu?",
+        "expected_sections": [
+          "129",
+          "136"
+        ],
+        "normalization": {
+          "skipped": false,
+          "ok": true,
+          "elapsed_s": 3.268,
+          "output": "Procedure for handling objections to mutation entries and the process for filing an appeal against a mutation order under Karnataka Land Revenue laws.",
+          "finish_reason": "stop",
+          "reasoning_len": 0,
+          "error": null
+        },
+        "retrieval_query": "Procedure for handling objections to mutation entries and the process for filing an appeal against a mutation order under Karnataka Land Revenue laws.",
+        "retrieved_ids": [
+          "KLR_ACT_S132",
+          "KLR_ACT_S136",
+          "KLR_ACT_S129",
+          "KLR_ACT_S135",
+          "SAKALA_MUTATION_EXTRACT"
+        ],
+        "retrieved_sections": [
+          "132",
+          "136",
+          "129",
+          "135",
+          "SAKALA_MUTATION_EXTRACT"
+        ],
+        "expected_hit": true,
+        "all_expected_hit": true,
+        "evidence_sufficient": true,
+        "answer": {
+          "attempted": true,
+          "ok": true,
+          "elapsed_s": 6.7,
+          "finish_reason": "stop",
+          "has_reasoning_content": false,
+          "reasoning_len": 0,
+          "citation_count": 5,
+          "citation_sections": [
+            "132",
+            "136",
+            "129",
+            "135"
+          ],
+          "json_valid": true,
+          "payload": {
+            "direct_answer": "Mutation entry ge objection hakidre, prescribed officer aa objection na 'Register of Disputed Cases' nalli note madabeku. Objections na enquiry madi dispose maduvaga, aa orders na Register of Mutations nalli record madabeku. Mutation order mele appeal madalu, aa order communication aadaga athava entry bagge tilidaga, 60 dina olage State Government prescribe madiruva officer ge appeal madabahudu.",
+            "simple_explanation": "Mutation entry bagge yaaradaru orally athava writing nalli objection hakidre, prescribed officer adannu 'Register of Disputed Cases' nalli entry madabeku. Aa objection bagge enquiry madi, officer decision tegedu aa order na Register of Mutations nalli record madabeku. Objections dispose madida order mele yaaru aggrieved (agrieved) iddare, avaru order kottu 60 dina olage prescribed officer ge appeal madabahudu. Sakala compendium prakara, Mutation Extract ge Deputy Commissioner appellate authority agiddare.",
+            "limitations": [
+              "The provided text does not specify the exact name of the 'prescribed officer' for appeals, only that it is an officer prescribed by the State Government.",
+              "The text does not detail the specific procedure or steps to file the appeal, only the time limit and the authority.",
+              "The text does not mention the specific grounds required to file an objection or appeal."
+            ]
+          },
+          "checks": {
+            "language_ok": true,
+            "kannada_char_count": 0,
+            "unretrieved_sections": [],
+            "fabricated_urls": [],
+            "claims_2026_current": false,
+            "grounded_clean": true
+          }
+        }
+      }
+    ]
+  }
+}

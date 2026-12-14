@@ -1,0 +1,6 @@
+{
+  "demo1_dense_index.npz": "9ab2968f4d429a06c8299a1f026fbdbb45c87612d2bfb14511f8b00a050e7934",
+  "demo1_dense_passages.jsonl": "314b60f24a0cf20eadb380e54e7f7c8ea1590eed0e01e35aac8ed21d5c24085e",
+  "demo1_bm25_index.json": "ed9a5029dff8aea29d32e861ac42a7ea2eef52b294820faf0d040ae6207a012d",
+  "demo1_evidence_dataset_v2.jsonl": "cf30097820c729c16d0adf0f250836e5b1981c8f16201484a9707969b9e2fb54"
+}
